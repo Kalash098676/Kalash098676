@@ -179,7 +179,7 @@ Compares DNN, RNN, LSTM and Random Forest models with PCA feature reduction for 
   <img width="49%" src="https://streak-stats.demolab.com?user=Kalash098676&theme=dark&hide_border=true&background=0D1117&ring=FFB6D9&fire=FFB6D9&currStreakLabel=FFB6D9" alt="GitHub streak"/>
 </p>
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kalash098676&bg_color=0D1117&color=FFB6D9&line=FFB6D9&point=ffffff&area=true&hide_border=true" alt="Contribution graph"/>
+  <img width="98%" src="https://ghchart.rshah.org/FFB6D9/Kalash098676" alt="Contribution graph"/>
 </p>
 
 ---
