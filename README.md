@@ -12,8 +12,6 @@
   <a href="https://www.linkedin.com/in/kalash-tyagi-72a16b333/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <!-- TODO: replace with your real email -->
   <a href="mailto:YOUR_REAL_EMAIL"><img src="https://img.shields.io/badge/Email-30202B?style=for-the-badge&logo=gmail&logoColor=FFB6D9" alt="Email"/></a>
-  <!-- TODO: upload resume PDF to the Portfolio repo's /public folder, then use that link -->
-  <a href="https://portfolio-gamma-rouge-28qowqh9qo.vercel.app/Kalash_Tyagi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-30202B?style=for-the-badge&logo=readdotcv&logoColor=FFB6D9" alt="Resume"/></a>
 </p>
 
 <p align="center">
