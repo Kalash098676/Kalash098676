@@ -71,7 +71,7 @@ Role-based platform for students, wardens and staff: lifestyle-based roommate ma
 
 `React 19` `Node.js` `Express` `MongoDB Atlas` `JWT` `Tailwind v4`
 
-[Code](https://github.com/Kalash098676/hostel)
+[Code](https://github.com/Kalash098676/hostel) · [Live demo](https://hostel-orpin-six.vercel.app/)
 
 </td>
 </tr>
@@ -100,44 +100,12 @@ Photo upload and management with an auto-refreshing feed supporting 100+ posts; 
 <tr>
 <td width="50%" valign="top">
 
-#### 🎵 [Spotify Backend](https://github.com/Kalash098676/spotify_backend)
-Spotify-inspired streaming backend with authentication, playlists and 10+ REST endpoints at under 200 ms average response time.
-
-`Node.js` `Express` `MongoDB` `REST`
-
-[Code](https://github.com/Kalash098676/spotify_backend) · [Live API](https://spotify-backend-flax.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
 #### 🎨 [UI-verse](https://github.com/Kalash098676/UIverse)
 Responsive showcase of 20+ reusable, animated UI components.
 
 `HTML` `CSS` `JavaScript`
 
 [Code](https://github.com/Kalash098676/UIverse) · [Live demo](https://ui-verse-u4yt.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 💪 [Fitness Website](https://github.com/Kalash098676/fitness-website)
-Team-built responsive site with 20+ workout plans and an integrated chatbot that cut manual query handling by 25%.
-
-`HTML` `CSS` `JavaScript`
-
-[Code](https://github.com/Kalash098676/fitness-website) · [Live demo](https://fitness-vkhj.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-#### ✨ [Personal Portfolio](https://github.com/Kalash098676/Portfolio)
-This portfolio site: projects, skills, experience and contact details, deployed on Vercel.
-
-`React` `Vite` `Framer Motion`
-
-[Code](https://github.com/Kalash098676/Portfolio) · [Live site](https://portfolio-gamma-rouge-28qowqh9qo.vercel.app/)
 
 </td>
 </tr>
