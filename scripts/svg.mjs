@@ -11,7 +11,7 @@ export const assetsDir = join(here, '..', 'assets')
 
 export const C = {
   black: '#05030A', dark: '#10071D', neon: '#8B5CF6', violet: '#A855F7',
-  blue: '#6366F1', lavender: '#C4B5FD', white: '#F8FAFC',
+  blue: '#6366F1', lavender: '#C4B5FD', white: '#F8FAFC', pink: '#FF64DA',
 }
 
 export const n = (v) => String(Math.round(v * 100) / 100)
@@ -74,12 +74,12 @@ export class Svg {
   }
 
   // Panel, nebula clouds and stars. Clouds are plain gradients: filters would be redrawn every frame.
-  space({ clouds = 12, stars = 0.00055, band = 0.5, strength = 1, r = 18 } = {}) {
+  space({ clouds = 12, stars = 0.00055, band = 0.5, strength = 1, r = 18, tints: palette = [C.neon, C.violet, C.blue, '#6D28D9'] } = {}) {
     const { w, h, rnd } = this
     this.def('panel', `<clipPath id="panel"><rect width="${w}" height="${h}" rx="${r}"/></clipPath>`)
     const bg = this.linear('bg', [[0, C.black], [0.55, C.dark], [1, C.black]], 'x1="0" y1="0" x2="1" y2="1"')
     this.add(`<g clip-path="url(#panel)"><rect width="${w}" height="${h}" fill="${bg}"/>`)
-    const tints = [C.neon, C.violet, C.blue, '#6D28D9'].map((c, i) =>
+    const tints = palette.map((c, i) =>
       this.radial(`cloud${i}`, [[0, c, 0.42], [0.45, c, 0.15], [1, c, 0]]))
     for (let i = 0; i < clouds; i++) {
       const t = (i + rnd(0, 1)) / clouds
@@ -108,9 +108,9 @@ export class Svg {
   }
 
   // Neon hairline around the panel, with bright corner brackets.
-  frame({ r = 18 } = {}) {
+  frame({ r = 18, accent = C.violet } = {}) {
     const { w, h } = this
-    const s = this.linear('edge', [[0, C.violet, 0.9], [0.5, C.blue, 0.25], [1, C.violet, 0.9]], 'x1="0" y1="0" x2="1" y2="1"')
+    const s = this.linear('edge', [[0, C.violet, 0.9], [0.5, C.blue, 0.25], [1, accent, 0.9]], 'x1="0" y1="0" x2="1" y2="1"')
     this.add(`</g><rect x=".75" y=".75" width="${w - 1.5}" height="${h - 1.5}" rx="${r - 0.75}" fill="none" stroke="${s}" stroke-width="1.5"/>`)
     return this
   }

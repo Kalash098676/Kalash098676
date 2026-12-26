@@ -2,6 +2,7 @@
 import { C, Svg, advances, measure, n, random } from './svg.mjs'
 
 const HUES = {
+  pink: ['#FFE4F8', C.pink, '#A21CAF', '#3B0764'],
   violet: [C.lavender, C.violet, '#5B21B6', '#1A0838'],
   blue: ['#C7D2FE', C.blue, '#3730A3', '#0A0B3C'],
   neon: ['#DDD6FE', C.neon, '#5B21B6', '#12063A'],
@@ -183,15 +184,15 @@ technology('technology-galaxy-mobile', 1)
 
 /* ---------- section banners ---------- */
 
-function banner(name, h, lines, desc, seed, art, { size = 42, x = 46, note } = {}) {
+function banner(name, h, lines, desc, seed, art, { size = 42, x = 46, note, tints, accent } = {}) {
   const s = new Svg(name, 1000, h, lines.join(' '), desc, seed)
-  s.space({ clouds: 12, strength: 0.85 })
+  s.space({ clouds: 12, strength: 0.85, tints })
   art(s)
   const lead = size * 1.12
   const top = (h - (lines.length - 1) * lead - (note ? 30 : 0)) / 2 + size * 0.35
   lines.forEach((l, i) => s.add(s.text(x, top + i * lead, l, { size, weight: 'x', spacing: 1 })))
   if (note) s.add(s.text(x, top + (lines.length - 1) * lead + 36, note, { size: 19, fill: C.lavender }))
-  s.frame().save()
+  s.frame({ accent }).save()
 }
 
 banner('projects-constellation', 220, ['FEATURED', 'PROJECTS'], 'A constellation whose stars are SharePlate, SkillBarter, UniNest and PulseWatch.', 41, (s) => {
@@ -216,10 +217,10 @@ banner('analytics-control-room', 240, ['DATA ANALYTICS &', 'BUSINESS INTELLIGENC
 }, { size: 36 })
 
 banner('command-center', 110, ['GITHUB COMMAND CENTER'], 'A starship console with a small ringed planet on the radar.', 63, (s) => {
-  s.add(`<g transform="translate(860 55)"><g stroke="${C.violet}" stroke-opacity=".5"><circle r="18"/><circle r="29"/><circle r="40" stroke-dasharray="4 6"/><path d="M-84 0H84M0-44V44" stroke-opacity=".3"/></g><path class="sweep" d="M0 0L40 0A40 40 0 0 0 28.3-28.3Z" fill="${C.violet}" opacity=".35"/></g>`)
+  s.add(`<g transform="translate(860 55)"><g stroke="${C.violet}" stroke-opacity=".5"><circle r="18"/><circle r="29"/><circle r="40" stroke-dasharray="4 6"/><path d="M-84 0H84M0-44V44" stroke-opacity=".3"/></g><path class="sweep" d="M0 0L40 0A40 40 0 0 0 28.3-28.3Z" fill="${C.pink}" opacity=".5"/></g>`)
   s.css.push('.sweep{animation:sweep 8s linear infinite}@keyframes sweep{to{transform:rotate(360deg)}}')
-  s.add(s.planet(860, 55, 11, { hues: HUES.orchid }))
-}, { size: 38 })
+  s.add(s.planet(860, 55, 11, { hues: HUES.pink }))
+}, { size: 38, tints: [C.neon, C.pink, C.violet, '#C026D3'], accent: C.pink })
 
 banner('contact-portal', 250, ['LET’S CONNECT', 'ACROSS THE', 'DIGITAL UNIVERSE'], 'A glowing portal made of turning rings, with a planet visible on the other side.', 74, (s) => {
   const core = s.radial('core', [[0, '#1E1147'], [0.7, '#2E1065'], [1, C.violet]])

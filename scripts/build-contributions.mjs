@@ -29,12 +29,12 @@ const summary = `${number(total)} contribution${total === 1 ? '' : 's'} in the l
 
 const s = new Svg('contribution-galaxy', 1000, 196, 'My contribution galaxy', `${summary}, on ${active} active days, from ${days[0].date} to ${days.at(-1).date}.`, 88)
 const title = 'MY CONTRIBUTION GALAXY'
-s.space({ clouds: 12, strength: 0.7 })
+s.space({ clouds: 12, strength: 0.7, tints: [C.neon, C.pink, C.violet, '#C026D3'] })
 s.add(s.text(48, 37, title, { size: 22, weight: 'x', spacing: 0.8 }))
 s.add(s.text(66 + measure(title, { size: 22, weight: 'x', spacing: 0.8 }), 36, `${summary}, on ${active} active days`, { size: 16, fill: C.lavender }))
 
 const step = 17
-const fills = ['#1C1236', '#4C1D95', '#7C3AED', '#B06CFF', '#EBDDFF']
+const fills = ['#1F1338', '#6D28D9', '#B53DE0', '#FF64DA', '#FFD6F5']
 const first = new Date(`${days[0].date}T00:00:00Z`)
 const offset = first.getUTCDay()
 const cells = ['', '', '', '', '']
@@ -57,9 +57,9 @@ labels.forEach(([x, name], i) => {
   if (x < 930 && !(labels[i + 1]?.[0] - x < 40)) s.add(s.text(x, 59, name, { size: 14, fill: C.lavender }))
 })
 cells.forEach((d, level) => d && s.add(`<path d="${d}" fill="${fills[level]}"${level === 4 ? ' class="glow"' : ''}/>`))
-s.css.push('.glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{fill:#C084FC}}')
+s.css.push('.glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{fill:#FF9BE8}}')
 s.add(s.text(814, 36, 'Less', { size: 14, anchor: 'end', fill: C.lavender }))
 fills.forEach((f, i) => s.add(`<rect x="${821 + i * step}" y="24" width="14" height="14" rx="3" fill="${f}"/>`))
 s.add(s.text(910, 36, 'More', { size: 14, fill: C.lavender }))
-s.frame().save()
+s.frame({ accent: C.pink }).save()
 console.log(summary)
