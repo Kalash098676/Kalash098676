@@ -34,7 +34,7 @@ s.add(s.heading(48, 37, title, { size: 22, weight: 'x', spacing: 0.8 }))
 s.add(s.text(66 + measure(title, { size: 22, weight: 'x', spacing: 0.8 }), 36, `${summary}, on ${active} active days`, { size: 16, fill: C.lavender }))
 
 const step = 17
-const fills = ['#1F1338', '#6D28D9', '#B53DE0', '#FF64DA', '#FFD6F5']
+const fills = ['#1C1236', '#4C1D95', '#7C3AED', '#A855F7', '#F5C6E8']
 const first = new Date(`${days[0].date}T00:00:00Z`)
 const offset = first.getUTCDay()
 const cells = ['', '', '', '', '']
@@ -57,7 +57,7 @@ labels.forEach(([x, name], i) => {
   if (x < 930 && !(labels[i + 1]?.[0] - x < 40)) s.add(s.text(x, 59, name, { size: 14, fill: C.lavender }))
 })
 cells.forEach((d, level) => d && s.add(`<path d="${d}" fill="${fills[level]}"${level === 4 ? ' class="glow"' : ''}/>`))
-s.css.push('.glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{fill:#FF9BE8}}')
+s.css.push('.glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{fill:#E7A3D5}}')
 s.add(s.text(814, 36, 'Less', { size: 14, anchor: 'end', fill: C.lavender }))
 fills.forEach((f, i) => s.add(`<rect x="${821 + i * step}" y="24" width="14" height="14" rx="3" fill="${f}"/>`))
 s.add(s.text(910, 36, 'More', { size: 14, fill: C.lavender }))
