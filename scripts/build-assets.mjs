@@ -19,7 +19,7 @@ function typing(s, x, y, size) {
   const total = slot * ROLES.length
   const o = { size, weight: 'b' }
   const caret = []
-  let out = s.text(x, y, '>', { ...o, fill: C.violet })
+  let out = s.text(x, y, '>', { ...o, fill: C.pink })
   const tx = x + size * 1.05
   ROLES.forEach((role, i) => {
     const stops = advances(role, o)
@@ -31,7 +31,7 @@ function typing(s, x, y, size) {
     s.def(`ty${i}`, `<clipPath id="ty${i}"><rect x="${n(tx)}" y="${n(y - size)}" width="0" height="${n(size * 1.4)}">${animate('width', keys, total)}</rect></clipPath>`)
     out += `<g class="motion" clip-path="url(#ty${i})">${s.text(tx, y, role, { ...o, fill: C.white })}</g>`
   })
-  out += `<rect class="motion" x="${n(tx)}" y="${n(y - size * 0.8)}" width="${n(size * 0.12)}" height="${n(size)}" fill="${C.violet}">${animate('x', [[0, 0], ...caret].map(([t, w]) => [t, tx + w + 3]), total)}</rect>`
+  out += `<rect class="motion" x="${n(tx)}" y="${n(y - size * 0.8)}" width="${n(size * 0.12)}" height="${n(size)}" fill="${C.pink}">${animate('x', [[0, 0], ...caret].map(([t, w]) => [t, tx + w + 3]), total)}</rect>`
   return out + `<g class="still" style="display:none">${s.text(tx, y, ROLES[0], { ...o, fill: C.white })}</g>`
 }
 const animate = (attr, keys, total) =>
@@ -55,7 +55,7 @@ function skyline(s, height, seed) {
       x += bw
     }
     out += `<path d="${d}V${h}Z" fill="${fill}" opacity="${op}" stroke="${C.neon}" stroke-opacity="${li ? 0.75 : 0.3}" stroke-width="1"/>`
-    if (li) out += `<path d="${windows}" stroke="${C.violet}" stroke-width="2.4" opacity=".75"/>`
+    if (li) out += `<path d="${windows}" stroke="${seed % 2 ? C.pink : C.violet}" stroke-width="2.4" opacity=".75"/>`
   })
   const haze = s.linear('haze', [[0, C.violet, 0], [1, C.violet, 0.34]], 'x1="0" y1="0" x2="0" y2="1"')
   return `<rect y="${h - height * 1.7}" width="${w}" height="${height * 1.7}" fill="${haze}"/>${out}`
@@ -87,7 +87,7 @@ function hero(name, w, h, o) {
   s.add(skyline(s, o.city, 21))
   // Dark veil behind the text keeps it readable over the clouds.
   s.add(`<rect width="${w}" height="${h}" fill="${o.veil(s)}"/>`)
-  const face = s.linear('face', [[0, C.white], [0.55, '#EDE4FF'], [1, C.violet]], 'gradientUnits="userSpaceOnUse" x1="0" y1="-720" x2="0" y2="60"')
+  const face = s.linear('face', [[0, C.white], [0.5, '#F3E8FF'], [0.8, '#D8A4FF'], [1, C.pink]], 'gradientUnits="userSpaceOnUse" x1="0" y1="-720" x2="0" y2="60"')
   ;['KALASH', 'TYAGI'].forEach((word, i) => {
     const y = o.name.y + i * o.name.size * 0.9
     const t = { size: o.name.size, weight: 'x', spacing: 2 }
@@ -129,7 +129,7 @@ hero('hero-galaxy-mobile', 600, 760, {
   s.add(`<path d="${grid}" stroke="${C.neon}" stroke-opacity=".09"/>`)
   // Astronaut
   const suit = s.linear('suit', [[0, '#6D4BD0'], [1, '#1B0B3A']], 'x1="0" y1="0" x2="0" y2="1"')
-  const visor = s.linear('visor', [[0, '#1E1147'], [0.55, '#4C1D95'], [1, C.violet]], 'x1="0" y1="0" x2="1" y2="1"')
+  const visor = s.linear('visor', [[0, '#1E1147'], [0.55, '#6D28D9'], [1, C.pink]], 'x1="0" y1="0" x2="1" y2="1"')
   const shell = s.linear('shell', [[0, C.white], [0.6, C.lavender], [1, '#6D4BD0']], 'x1="0" y1="0" x2="1" y2="1"')
   s.add(`<circle cx="230" cy="166" r="118" stroke="${C.violet}" stroke-opacity=".5" stroke-dasharray="3 9"/><circle cx="230" cy="166" r="132" stroke="${C.blue}" stroke-opacity=".45" stroke-dasharray="70 40"/>`)
   s.add(`<path d="M112 300c2-52 38-76 74-80h88c36 4 72 28 74 80Z" fill="${suit}" stroke="${C.lavender}" stroke-opacity=".7" stroke-width="1.5"/><path d="M190 262h80v26h-80z" fill="#10071D" stroke="${C.violet}"/><path class="tw" d="M202 275h14m8 0h8m8 0h18" stroke="${C.lavender}" stroke-width="4"/><path d="M146 300v-26m168 26v-26" stroke="${C.lavender}" stroke-opacity=".6" stroke-width="1.5"/>`)
@@ -137,9 +137,9 @@ hero('hero-galaxy-mobile', 600, 760, {
   s.add(`<path d="M194 144c2-14 12-22 28-23" stroke="${C.white}" stroke-width="5" stroke-linecap="round" opacity=".75"/><path d="M212 158l-10 9 10 9m36-18l10 9-10 9m-13-22l-9 26" stroke="${C.white}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`)
   s.add(`<rect x="24" y="300" width="412" height="236" rx="14" fill="#0B0518" fill-opacity=".9" stroke="${C.neon}" stroke-opacity=".6"/>`)
   s.add(s.text(46, 346, 'KALASH TYAGI', { size: 32, weight: 'x' }))
-  s.add(`<path d="M46 362H414" stroke="${C.violet}" stroke-opacity=".6"/>`)
+  s.add(`<path d="M46 362H414" stroke="${C.pink}" stroke-opacity=".6"/>`)
   ;[['DEGREE', 'B.Tech, Information Technology'], ['CAMPUS', 'KIET, Ghaziabad'], ['BATCH', '2023 – 2027'], ['FOCUS', 'MERN stack, data analytics'], ['INTERN', 'True Knock Tech, 2026']].forEach(([k, v], i) => {
-    s.add(s.text(46, 393 + i * 31, k, { size: 14, weight: 'b', fill: '#B794FA', spacing: 0.8 }), s.text(136, 393 + i * 31, v, { size: 18 }))
+    s.add(s.text(46, 393 + i * 31, k, { size: 14, weight: 'b', fill: '#FF9BE8', spacing: 0.8 }), s.text(136, 393 + i * 31, v, { size: 18 }))
   })
   s.frame().save()
 }
@@ -149,9 +149,9 @@ hero('hero-galaxy-mobile', 600, 760, {
 const TECH = [
   ['FRONTEND', HUES.neon, ['HTML5', 'CSS3', 'JavaScript', 'React', 'Tailwind CSS']],
   ['BACKEND', HUES.blue, ['Node.js', 'Express.js', 'REST APIs', 'Socket.IO']],
-  ['DATABASE', HUES.orchid, ['MongoDB', 'SQL']],
+  ['DATABASE', HUES.pink, ['MongoDB', 'SQL']],
   ['PROGRAMMING', HUES.violet, ['C', 'C++', 'Python', 'JavaScript']],
-  ['DATA ANALYTICS', HUES.orchid, ['Power BI', 'Tableau', 'Excel', 'SQL', 'DAX', 'Data Visualization']],
+  ['DATA ANALYTICS', HUES.pink, ['Power BI', 'Tableau', 'Excel', 'SQL', 'DAX', 'Data Visualization']],
   ['CLOUD AND TOOLS', HUES.blue, ['AWS', 'Git', 'GitHub', 'VS Code']],
 ]
 function technology(name, cols) {
@@ -184,15 +184,15 @@ technology('technology-galaxy-mobile', 1)
 
 /* ---------- section banners ---------- */
 
-function banner(name, h, lines, desc, seed, art, { size = 42, x = 46, note, tints, accent } = {}) {
+function banner(name, h, lines, desc, seed, art, { size = 42, x = 46, note } = {}) {
   const s = new Svg(name, 1000, h, lines.join(' '), desc, seed)
-  s.space({ clouds: 12, strength: 0.85, tints })
+  s.space({ clouds: 12, strength: 0.85 })
   art(s)
   const lead = size * 1.12
   const top = (h - (lines.length - 1) * lead - (note ? 30 : 0)) / 2 + size * 0.35
   lines.forEach((l, i) => s.add(s.text(x, top + i * lead, l, { size, weight: 'x', spacing: 1 })))
   if (note) s.add(s.text(x, top + (lines.length - 1) * lead + 36, note, { size: 19, fill: C.lavender }))
-  s.frame({ accent }).save()
+  s.frame().save()
 }
 
 banner('projects-constellation', 220, ['FEATURED', 'PROJECTS'], 'A constellation whose stars are SharePlate, SkillBarter, UniNest and PulseWatch.', 41, (s) => {
@@ -212,21 +212,21 @@ banner('analytics-control-room', 240, ['DATA ANALYTICS &', 'BUSINESS INTELLIGENC
   s.add(s.planet(790, 104, 50, { hues: HUES.blue, tilt: -12, flow: true }))
   const glass = s.linear('glass', [[0, C.blue, 0.32], [1, C.violet, 0.1]], 'x1="0" y1="0" x2="1" y2="1"')
   const screen = (d, inner) => s.add(`<path d="${d}" fill="${glass}" stroke="${C.lavender}" stroke-opacity=".7"/>`, inner)
-  screen('M604 60l72 12v76l-72 10z', `<path d="M618 128V112m12 14V98m12 26V106m12 16V92" stroke="${C.lavender}" stroke-width="6" opacity=".85"/>`)
-  screen('M976 60l-72 12v76l72 10z', `<path d="M916 126l14-18 14 9 20-28" stroke="${C.lavender}" stroke-width="2.6" opacity=".9"/><circle cx="964" cy="89" r="3.5" fill="${C.white}"/>`)
+  screen('M604 60l72 12v76l-72 10z', `<path d="M618 128V112m12 14V98m12 26V106m12 16V92" stroke="${C.pink}" stroke-width="6" opacity=".85"/>`)
+  screen('M976 60l-72 12v76l72 10z', `<path d="M916 126l14-18 14 9 20-28" stroke="${C.pink}" stroke-width="2.6" opacity=".9"/><circle cx="964" cy="89" r="3.5" fill="${C.white}"/>`)
 }, { size: 36 })
 
 banner('command-center', 110, ['GITHUB COMMAND CENTER'], 'A starship console with a small ringed planet on the radar.', 63, (s) => {
   s.add(`<g transform="translate(860 55)"><g stroke="${C.violet}" stroke-opacity=".5"><circle r="18"/><circle r="29"/><circle r="40" stroke-dasharray="4 6"/><path d="M-84 0H84M0-44V44" stroke-opacity=".3"/></g><path class="sweep" d="M0 0L40 0A40 40 0 0 0 28.3-28.3Z" fill="${C.pink}" opacity=".5"/></g>`)
   s.css.push('.sweep{animation:sweep 8s linear infinite}@keyframes sweep{to{transform:rotate(360deg)}}')
   s.add(s.planet(860, 55, 11, { hues: HUES.pink }))
-}, { size: 38, tints: [C.neon, C.pink, C.violet, '#C026D3'], accent: C.pink })
+}, { size: 38 })
 
 banner('contact-portal', 250, ['LET’S CONNECT', 'ACROSS THE', 'DIGITAL UNIVERSE'], 'A glowing portal made of turning rings, with a planet visible on the other side.', 74, (s) => {
   const core = s.radial('core', [[0, '#1E1147'], [0.7, '#2E1065'], [1, C.violet]])
-  s.add(`<g transform="translate(800 125)"><circle r="190" fill="${s.radial('pg', [[0.35, C.violet, 0.6], [1, C.violet, 0]])}"/><circle r="84" fill="${core}"/><g class="spin"><circle r="98" stroke="${C.lavender}" stroke-width="3" stroke-dasharray="120 34 20 34"/></g><g class="spin back"><circle r="110" stroke="${C.blue}" stroke-width="5" stroke-dasharray="60 26"/></g><circle r="84" stroke="${C.white}" stroke-width="2.5"/></g>`)
+  s.add(`<g transform="translate(800 125)"><circle r="190" fill="${s.radial('pg', [[0.35, C.violet, 0.6], [1, C.violet, 0]])}"/><circle r="84" fill="${core}"/><g class="spin"><circle r="98" stroke="${C.lavender}" stroke-width="3" stroke-dasharray="120 34 20 34"/></g><g class="spin back"><circle r="110" stroke="${C.pink}" stroke-width="5" stroke-dasharray="60 26"/></g><circle r="84" stroke="${C.white}" stroke-width="2.5"/></g>`)
   s.css.push('.spin{animation:spin 30s linear infinite}.back{animation-direction:reverse;animation-duration:44s}@keyframes spin{to{transform:rotate(360deg)}}')
-  s.add(s.planet(800, 125, 30, { hues: HUES.orchid, flow: true }))
+  s.add(s.planet(800, 125, 30, { hues: HUES.pink, flow: true }))
 }, { size: 44 })
 
 // Slim strips that separate the two kinds of dashboards.
@@ -234,12 +234,12 @@ function label(name, title, hues, seed) {
   const s = new Svg(name, 1000, 76, title, 'A slim neon strip with a small ringed planet.', seed)
   s.space({ clouds: 9, strength: 0.7, r: 14 })
   s.add(s.planet(58, 38, 15, { hues }), s.text(104, 48, title, { size: 28, weight: 'x', spacing: 1.2 }))
-  const beam = s.linear('beam', [[0, C.violet], [1, C.blue, 0]], 'gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="960" y2="0"')
+  const beam = s.linear('beam', [[0, C.violet], [0.5, C.pink], [1, C.pink, 0]], 'gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="960" y2="0"')
   s.add(`<path d="M${n(130 + measure(title, { size: 28, weight: 'x', spacing: 1.2 }))} 38H960" stroke="${beam}" stroke-width="2"/>`)
   s.frame({ r: 14 }).save()
 }
 label('label-tableau', 'TABLEAU', HUES.blue, 57)
-label('label-power-bi', 'POWER BI', HUES.orchid, 58)
+label('label-power-bi', 'POWER BI', HUES.pink, 58)
 
 /* ---------- certifications ---------- */
 
@@ -260,7 +260,7 @@ function achievements(name, cols) {
   s.space({ clouds: 13, strength: 0.8 })
   s.add(s.text(w / 2, 62, 'CERTIFICATIONS', { size: 40, weight: 'x', anchor: 'middle', spacing: 1.5 }))
   const holo = s.linear('holo', [[0, C.neon, 0.34], [0.5, C.blue, 0.1], [1, C.violet, 0.3]], 'x1="0" y1="0" x2="1" y2="1"')
-  const rim = s.linear('rim', [[0, C.lavender], [0.5, C.neon, 0.35], [1, C.violet]], 'x1="0" y1="0" x2="1" y2="1"')
+  const rim = s.linear('rim', [[0, C.lavender], [0.5, C.neon, 0.35], [1, C.pink]], 'x1="0" y1="0" x2="1" y2="1"')
   const left = (w - cols * cardW - (cols - 1) * gap) / 2
   CERTS.forEach(([mark, title, issuer], i) => {
     const x = left + (i % cols) * (cardW + gap)
@@ -269,7 +269,7 @@ function achievements(name, cols) {
     const cy = y + ch / 2 - (cols === 1 ? 0 : 34)
     const cx = x + 46
     const hex = Array.from({ length: 6 }, (_, k) => `${n(cx + 28 * Math.sin((k * Math.PI) / 3))} ${n(cy - 28 * Math.cos((k * Math.PI) / 3))}`).join('L')
-    s.add(`<path d="M${hex}Z" fill="#2A1457" stroke="${C.violet}" stroke-width="2"/>`, s.text(cx, cy + 6, mark, { size: 17, weight: 'x', anchor: 'middle' }))
+    s.add(`<path d="M${hex}Z" fill="#2A1457" stroke="${C.pink}" stroke-width="2"/>`, s.text(cx, cy + 6, mark, { size: 17, weight: 'x', anchor: 'middle' }))
     if (cols === 1) {
       title.forEach((l, k) => s.add(s.text(x + 92, y + 52 + k * 28, l, { size: 24, weight: 'b' })))
       s.add(s.text(x + 92, y + 116, issuer, { size: 19, fill: C.lavender }))
@@ -295,8 +295,8 @@ achievements('achievements-galaxy-mobile', 1)
 }
 {
   const s = new Svg('section-divider', 1000, 28, 'Divider', 'A thin neon orbit line with a small star.', 3)
-  const line = s.linear('l', [[0, C.neon, 0], [0.5, C.violet], [1, C.blue, 0]], 'gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0"')
-  s.add(`<path d="M0 14H476M524 14H1000" stroke="${line}" stroke-width="2"/><ellipse cx="500" cy="14" rx="20" ry="6" stroke="${C.neon}" stroke-width="1.6" transform="rotate(-18 500 14)"/><circle cx="500" cy="14" r="6" fill="${C.violet}"/>`)
+  const line = s.linear('l', [[0, C.neon, 0], [0.35, C.violet], [0.65, C.pink], [1, C.pink, 0]], 'gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0"')
+  s.add(`<path d="M0 14H476M524 14H1000" stroke="${line}" stroke-width="2"/><ellipse cx="500" cy="14" rx="20" ry="6" stroke="${C.neon}" stroke-width="1.6" transform="rotate(-18 500 14)"/><circle cx="500" cy="14" r="6" fill="${C.pink}"/>`)
   s.save()
 }
 {

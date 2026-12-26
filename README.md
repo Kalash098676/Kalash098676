@@ -7,15 +7,15 @@
 
 <p align="center">
   <a href="https://portfolio-ivory-seven-hs6jebcd2r.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=C4B5FD" alt="Portfolio"/></a>
-  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=C4B5FD" alt="GitHub"/></a>
+  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-BE1889?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/kalash-tyagi-72a16b333/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email"/></a>
+  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-BE1889?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Kalash098676?style=flat-square&label=Followers&labelColor=10071D&color=8B5CF6" alt="GitHub followers"/>
-  <img src="https://komarev.com/ghpvc/?username=Kalash098676&label=Profile+views&color=8B5CF6&style=flat-square" alt="Profile views"/>
-  <a href="https://github.com/Kalash098676?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKalash098676&query=%24.public_repos&style=flat-square&label=Public%20repos&labelColor=10071D&color=8B5CF6" alt="Public repositories"/></a>
+  <img src="https://img.shields.io/github/followers/Kalash098676?style=flat-square&label=Followers&labelColor=10071D&color=BE1889" alt="GitHub followers"/>
+  <img src="https://komarev.com/ghpvc/?username=Kalash098676&label=Profile+views&color=BE1889&style=flat-square" alt="Profile views"/>
+  <a href="https://github.com/Kalash098676?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKalash098676&query=%24.public_repos&style=flat-square&label=Public%20repos&labelColor=10071D&color=BE1889" alt="Public repositories"/></a>
 </p>
 
 <p align="center">
@@ -160,7 +160,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Second page with filterable employee details; synthetic dataset, made for learning</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Tableau-4C1D95?style=flat-square" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Tableau-BE1889?style=flat-square" alt="Tableau"/>
 <img src="https://img.shields.io/badge/Excel-4C1D95?style=flat-square" alt="Excel"/>
 <img src="https://img.shields.io/badge/Figma-4C1D95?style=flat-square" alt="Figma"/>
 </p>
@@ -183,7 +183,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Fruits and vegetables are the top category</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-4C1D95?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20BI-BE1889?style=flat-square" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
 <img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
 </p>
@@ -199,7 +199,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Synthetic dataset, made for learning</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-4C1D95?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20BI-BE1889?style=flat-square" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
 <img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
 </p>
@@ -219,7 +219,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Large pizzas bring in 45.89% of revenue</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-4C1D95?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20BI-BE1889?style=flat-square" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
 <img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
 <img src="https://img.shields.io/badge/SQL-4C1D95?style=flat-square" alt="SQL"/>
@@ -260,9 +260,9 @@ Build scalable applications, improve my technical expertise and contribute to im
 
 <p align="center">
   <a href="https://portfolio-ivory-seven-hs6jebcd2r.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=C4B5FD" alt="Portfolio"/></a>
-  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=C4B5FD" alt="GitHub"/></a>
+  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-BE1889?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/kalash-tyagi-72a16b333/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email"/></a>
+  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-BE1889?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
 </p>
 
 <p align="center">

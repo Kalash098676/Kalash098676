@@ -29,7 +29,7 @@ const summary = `${number(total)} contribution${total === 1 ? '' : 's'} in the l
 
 const s = new Svg('contribution-galaxy', 1000, 196, 'My contribution galaxy', `${summary}, on ${active} active days, from ${days[0].date} to ${days.at(-1).date}.`, 88)
 const title = 'MY CONTRIBUTION GALAXY'
-s.space({ clouds: 12, strength: 0.7, tints: [C.neon, C.pink, C.violet, '#C026D3'] })
+s.space({ clouds: 12, strength: 0.7 })
 s.add(s.text(48, 37, title, { size: 22, weight: 'x', spacing: 0.8 }))
 s.add(s.text(66 + measure(title, { size: 22, weight: 'x', spacing: 0.8 }), 36, `${summary}, on ${active} active days`, { size: 16, fill: C.lavender }))
 
@@ -61,5 +61,5 @@ s.css.push('.glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{fil
 s.add(s.text(814, 36, 'Less', { size: 14, anchor: 'end', fill: C.lavender }))
 fills.forEach((f, i) => s.add(`<rect x="${821 + i * step}" y="24" width="14" height="14" rx="3" fill="${f}"/>`))
 s.add(s.text(910, 36, 'More', { size: 14, fill: C.lavender }))
-s.frame({ accent: C.pink }).save()
+s.frame().save()
 console.log(summary)

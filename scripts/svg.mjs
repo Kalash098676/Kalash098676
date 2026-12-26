@@ -74,10 +74,10 @@ export class Svg {
   }
 
   // Panel, nebula clouds and stars. Clouds are plain gradients: filters would be redrawn every frame.
-  space({ clouds = 12, stars = 0.00055, band = 0.5, strength = 1, r = 18, tints: palette = [C.neon, C.violet, C.blue, '#6D28D9'] } = {}) {
+  space({ clouds = 12, stars = 0.00055, band = 0.5, strength = 1, r = 18, tints: palette = [C.neon, C.pink, C.violet, '#6D28D9'] } = {}) {
     const { w, h, rnd } = this
     this.def('panel', `<clipPath id="panel"><rect width="${w}" height="${h}" rx="${r}"/></clipPath>`)
-    const bg = this.linear('bg', [[0, C.black], [0.55, C.dark], [1, C.black]], 'x1="0" y1="0" x2="1" y2="1"')
+    const bg = this.linear('bg', [[0, C.black], [0.55, '#1A0B30'], [1, C.black]], 'x1="0" y1="0" x2="1" y2="1"')
     this.add(`<g clip-path="url(#panel)"><rect width="${w}" height="${h}" fill="${bg}"/>`)
     const tints = palette.map((c, i) =>
       this.radial(`cloud${i}`, [[0, c, 0.42], [0.45, c, 0.15], [1, c, 0]]))
@@ -108,7 +108,7 @@ export class Svg {
   }
 
   // Neon hairline around the panel, with bright corner brackets.
-  frame({ r = 18, accent = C.violet } = {}) {
+  frame({ r = 18, accent = C.pink } = {}) {
     const { w, h } = this
     const s = this.linear('edge', [[0, C.violet, 0.9], [0.5, C.blue, 0.25], [1, accent, 0.9]], 'x1="0" y1="0" x2="1" y2="1"')
     this.add(`</g><rect x=".75" y=".75" width="${w - 1.5}" height="${h - 1.5}" rx="${r - 0.75}" fill="none" stroke="${s}" stroke-width="1.5"/>`)
@@ -126,7 +126,7 @@ export class Svg {
       bands += `<path d="M${-r} ${n(y * r)}q${r} ${n(r * 0.3)} ${2 * r} 0" stroke="${rnd() > 0.5 ? hues[0] : hues[3]}" stroke-width="${n(rnd(0.03, 0.12) * r)}" opacity="${n(rnd(0.12, 0.34))}"/>`
     }
     const rings = [[1.42, 0.05, 0.5], [1.56, 0.1, 0.85], [1.72, 0.03, 0.6], [1.86, 0.015, 0.8]]
-    const metal = ring && this.linear(`pr${id}`, [[0, hues[1], 0.15], [0.25, hues[0], 0.9], [0.5, hues[1], 0.75], [0.8, C.white, 0.9], [1, hues[1], 0.2]],
+    const metal = ring && this.linear(`pr${id}`, [[0, hues[1], 0.15], [0.25, hues[0], 0.9], [0.5, hues[1], 0.75], [0.8, '#FFD6F5', 0.95], [1, C.pink, 0.45]],
       `gradientUnits="userSpaceOnUse" x1="${n(-1.9 * r)}" y1="0" x2="${n(1.9 * r)}" y2="0"`)
     const half = (sweep) => !ring ? '' : `<g fill="none" stroke="${metal}">${rings.map(([k, w, o]) =>
       `<path d="M${n(-k * r)} 0A${n(k * r)} ${n(k * r * 0.24)} 0 0 ${sweep} ${n(k * r)} 0" stroke-width="${n(Math.max(0.8, w * r))}" opacity="${sweep ? o * 0.6 : o}"/>`).join('')}</g>`
