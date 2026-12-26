@@ -7,15 +7,15 @@
 
 <p align="center">
   <a href="https://portfolio-ivory-seven-hs6jebcd2r.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=C4B5FD" alt="Portfolio"/></a>
-  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-BE1889?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
+  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-A21CAF?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/kalash-tyagi-72a16b333/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-BE1889?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
+  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-A21CAF?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Kalash098676?style=flat-square&label=Followers&labelColor=10071D&color=BE1889" alt="GitHub followers"/>
-  <img src="https://komarev.com/ghpvc/?username=Kalash098676&label=Profile+views&color=BE1889&style=flat-square" alt="Profile views"/>
-  <a href="https://github.com/Kalash098676?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKalash098676&query=%24.public_repos&style=flat-square&label=Public%20repos&labelColor=10071D&color=BE1889" alt="Public repositories"/></a>
+  <img src="https://img.shields.io/github/followers/Kalash098676?style=flat-square&label=Followers&labelColor=10071D&color=A21CAF" alt="GitHub followers"/>
+  <img src="https://komarev.com/ghpvc/?username=Kalash098676&label=Profile+views&color=A21CAF&style=flat-square" alt="Profile views"/>
+  <a href="https://github.com/Kalash098676?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKalash098676&query=%24.public_repos&style=flat-square&label=Public%20repos&labelColor=10071D&color=A21CAF" alt="Public repositories"/></a>
 </p>
 
 <p align="center">
@@ -71,12 +71,12 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Live rescue map and hunger heatmap</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
+<img src="https://img.shields.io/badge/React-A21CAF?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-A21CAF?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Socket.IO-BE1889?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-BE1889?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Socket.IO-A21CAF?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-A21CAF?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
 </p>
 <p><a href="https://github.com/Kalash098676/S_P_v2"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://s-p-v2.vercel.app"><b>Live demo</b></a></p>
 </td>
@@ -90,11 +90,11 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Chat, reviews and an admin panel</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
+<img src="https://img.shields.io/badge/React-A21CAF?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-A21CAF?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-BE1889?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-A21CAF?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
 </p>
 <p><a href="https://github.com/Kalash098676/SkillBarter"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://skill-barter-amber.vercel.app"><b>Live demo</b></a></p>
 </td>
@@ -110,11 +110,11 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Mess menus with ratings, CSV reports</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
+<img src="https://img.shields.io/badge/React-A21CAF?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-A21CAF?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-BE1889?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-A21CAF?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
 </p>
 <p><a href="https://github.com/Kalash098676/hostel"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://hostel-orpin-six.vercel.app"><b>Live demo</b></a></p>
 </td>
@@ -128,11 +128,11 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Simulator you can try without an account</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
+<img src="https://img.shields.io/badge/React-A21CAF?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-A21CAF?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Python-BE1889?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/>
+<img src="https://img.shields.io/badge/Python-A21CAF?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/>
 <img src="https://img.shields.io/badge/scikit--learn-4C1D95?style=flat-square&logo=scikitlearn&logoColor=C4B5FD" alt="scikit-learn"/>
 </p>
 <p><a href="https://github.com/Kalash098676/PulseWatch"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://pulse-watch-black.vercel.app"><b>Live demo</b></a></p>
@@ -160,7 +160,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Second page with filterable employee details; synthetic dataset, made for learning</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Tableau-BE1889?style=flat-square" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Tableau-A21CAF?style=flat-square" alt="Tableau"/>
 <img src="https://img.shields.io/badge/Excel-4C1D95?style=flat-square" alt="Excel"/>
 <img src="https://img.shields.io/badge/Figma-4C1D95?style=flat-square" alt="Figma"/>
 </p>
@@ -183,7 +183,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Fruits and vegetables are the top category</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-BE1889?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20BI-A21CAF?style=flat-square" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
 <img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
 </p>
@@ -199,7 +199,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Synthetic dataset, made for learning</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-BE1889?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20BI-A21CAF?style=flat-square" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
 <img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
 </p>
@@ -219,7 +219,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Large pizzas bring in 45.89% of revenue</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-BE1889?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20BI-A21CAF?style=flat-square" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
 <img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
 <img src="https://img.shields.io/badge/SQL-4C1D95?style=flat-square" alt="SQL"/>
@@ -238,10 +238,10 @@ Build scalable applications, improve my technical expertise and contribute to im
   <img src="https://streak-stats.demolab.com?card_width=700&card_height=200&user=Kalash098676&background=291B3E&border=291B3E&stroke=A960FF&ring=FF64DA&fire=FF64DA&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FF64DA&sideLabels=C4B5FD&dates=C4B5FD" width="550" alt="GitHub contribution streak"/><br/>
   <img src="assets/contribution-galaxy.svg" width="100%" alt="My contribution galaxy: a purple calendar of my GitHub contributions over the last year"/><br/>
   <b>Recently active</b> &nbsp;
-  <a href="https://github.com/Kalash098676/PulseWatch"><img src="https://img.shields.io/github/last-commit/Kalash098676/PulseWatch?style=flat-square&label=PulseWatch&labelColor=10071D&color=BE1889" alt="PulseWatch last commit"/></a>
-  <a href="https://github.com/Kalash098676/SkillBarter"><img src="https://img.shields.io/github/last-commit/Kalash098676/SkillBarter?style=flat-square&label=SkillBarter&labelColor=10071D&color=BE1889" alt="SkillBarter last commit"/></a>
-  <a href="https://github.com/Kalash098676/S_P_v2"><img src="https://img.shields.io/github/last-commit/Kalash098676/S_P_v2?style=flat-square&label=SharePlate&labelColor=10071D&color=BE1889" alt="SharePlate last commit"/></a>
-  <a href="https://github.com/Kalash098676/hostel"><img src="https://img.shields.io/github/last-commit/Kalash098676/hostel?style=flat-square&label=UniNest&labelColor=10071D&color=BE1889" alt="UniNest last commit"/></a>
+  <a href="https://github.com/Kalash098676/PulseWatch"><img src="https://img.shields.io/github/last-commit/Kalash098676/PulseWatch?style=flat-square&label=PulseWatch&labelColor=10071D&color=A21CAF" alt="PulseWatch last commit"/></a>
+  <a href="https://github.com/Kalash098676/SkillBarter"><img src="https://img.shields.io/github/last-commit/Kalash098676/SkillBarter?style=flat-square&label=SkillBarter&labelColor=10071D&color=A21CAF" alt="SkillBarter last commit"/></a>
+  <a href="https://github.com/Kalash098676/S_P_v2"><img src="https://img.shields.io/github/last-commit/Kalash098676/S_P_v2?style=flat-square&label=SharePlate&labelColor=10071D&color=A21CAF" alt="SharePlate last commit"/></a>
+  <a href="https://github.com/Kalash098676/hostel"><img src="https://img.shields.io/github/last-commit/Kalash098676/hostel?style=flat-square&label=UniNest&labelColor=10071D&color=A21CAF" alt="UniNest last commit"/></a>
 </p>
 
 <h3 id="certifications" align="center">
@@ -260,9 +260,9 @@ Build scalable applications, improve my technical expertise and contribute to im
 
 <p align="center">
   <a href="https://portfolio-ivory-seven-hs6jebcd2r.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=C4B5FD" alt="Portfolio"/></a>
-  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-BE1889?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
+  <a href="https://github.com/Kalash098676"><img src="https://img.shields.io/badge/GitHub-A21CAF?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/kalash-tyagi-72a16b333/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-BE1889?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
+  <a href="mailto:kalashtyagi23339@gmail.com"><img src="https://img.shields.io/badge/Email-A21CAF?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
 </p>
 
 <p align="center">

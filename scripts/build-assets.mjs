@@ -132,11 +132,11 @@ hero('hero-galaxy-mobile', 600, 760, {
   const visor = s.linear('visor', [[0, '#1E1147'], [0.55, '#6D28D9'], [1, C.pink]], 'x1="0" y1="0" x2="1" y2="1"')
   const shell = s.linear('shell', [[0, C.white], [0.6, C.lavender], [1, '#6D4BD0']], 'x1="0" y1="0" x2="1" y2="1"')
   s.add(`<circle cx="230" cy="166" r="118" stroke="${C.violet}" stroke-opacity=".5" stroke-dasharray="3 9"/><circle cx="230" cy="166" r="132" stroke="${C.blue}" stroke-opacity=".45" stroke-dasharray="70 40"/>`)
-  s.add(`<path d="M112 300c2-52 38-76 74-80h88c36 4 72 28 74 80Z" fill="${suit}" stroke="${C.lavender}" stroke-opacity=".7" stroke-width="1.5"/><path d="M190 262h80v26h-80z" fill="#10071D" stroke="${C.violet}"/><path class="tw" d="M202 275h14m8 0h8m8 0h18" stroke="${C.lavender}" stroke-width="4"/><path d="M146 300v-26m168 26v-26" stroke="${C.lavender}" stroke-opacity=".6" stroke-width="1.5"/>`)
-  s.add(`<rect x="184" y="212" width="92" height="17" rx="8" fill="#2A1457" stroke="${C.lavender}"/><circle cx="230" cy="152" r="68" fill="${shell}"/><rect x="156" y="136" width="16" height="36" rx="6" fill="${C.neon}"/><rect x="288" y="136" width="16" height="36" rx="6" fill="${C.neon}"/><rect x="178" y="110" width="104" height="82" rx="38" fill="${visor}" stroke="#2A1457" stroke-width="4"/>`)
+  s.add(`<path d="M112 300c2-52 38-76 74-80h88c36 4 72 28 74 80Z" fill="${suit}" stroke="${C.lavender}" stroke-opacity=".7" stroke-width="1.5"/><path d="M190 262h80v26h-80z" fill="#10071D" stroke="${C.violet}"/><path class="tw" d="M202 275h14m8 0h8m8 0h18" stroke="#FF9BE8" stroke-width="4"/><path d="M146 300v-26m168 26v-26" stroke="${C.lavender}" stroke-opacity=".6" stroke-width="1.5"/>`)
+  s.add(`<rect x="184" y="212" width="92" height="17" rx="8" fill="#2A1457" stroke="${C.lavender}"/><circle cx="230" cy="152" r="68" fill="${shell}"/><rect x="156" y="136" width="16" height="36" rx="6" fill="#D946EF"/><rect x="288" y="136" width="16" height="36" rx="6" fill="#D946EF"/><rect x="178" y="110" width="104" height="82" rx="38" fill="${visor}" stroke="#2A1457" stroke-width="4"/>`)
   s.add(`<path d="M194 144c2-14 12-22 28-23" stroke="${C.white}" stroke-width="5" stroke-linecap="round" opacity=".75"/><path d="M212 158l-10 9 10 9m36-18l10 9-10 9m-13-22l-9 26" stroke="${C.white}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`)
   s.add(`<rect x="24" y="300" width="412" height="236" rx="14" fill="#0B0518" fill-opacity=".9" stroke="${C.neon}" stroke-opacity=".6"/>`)
-  s.add(s.text(46, 346, 'KALASH TYAGI', { size: 32, weight: 'x' }))
+  s.add(s.heading(46, 346, 'KALASH TYAGI', { size: 32 }))
   s.add(`<path d="M46 362H414" stroke="${C.pink}" stroke-opacity=".6"/>`)
   ;[['DEGREE', 'B.Tech, Information Technology'], ['CAMPUS', 'KIET, Ghaziabad'], ['BATCH', '2023 – 2027'], ['FOCUS', 'MERN stack, data analytics'], ['INTERN', 'True Knock Tech, 2026']].forEach(([k, v], i) => {
     s.add(s.text(46, 393 + i * 31, k, { size: 14, weight: 'b', fill: '#FF9BE8', spacing: 0.8 }), s.text(136, 393 + i * 31, v, { size: 18 }))
@@ -160,7 +160,7 @@ function technology(name, cols) {
   const s = new Svg(name, cell * cols, head + row * rows + 14, 'Technology galaxy',
     `My tech stack drawn as six planets. ${TECH.map(([t, , l]) => `${t}: ${l.join(', ')}`).join('. ')}.`, 31)
   s.space({ clouds: 14, strength: 0.75 })
-  s.add(s.text(s.w / 2, 62, 'TECHNOLOGY GALAXY', { size: cols === 1 ? 36 : 40, weight: 'x', anchor: 'middle', spacing: 1.5 }))
+  s.add(s.heading(s.w / 2, 62, 'TECHNOLOGY GALAXY', { size: cols === 1 ? 36 : 40, weight: 'x', anchor: 'middle', spacing: 1.5 }))
   TECH.forEach(([title, hues, list], i) => {
     const x = (i % cols) * cell - (cols === 1 ? 20 : 0)
     const y = head + Math.floor(i / cols) * row
@@ -171,7 +171,7 @@ function technology(name, cols) {
     s.add(`<path d="${line}" stroke="${hues[1]}" stroke-opacity=".6"/>`)
     s.add(s.planet(x + 100, y + 84, 40, { hues, tilt: i % 2 ? 16 : -18, ring: i !== 2 && i !== 4 }))
     if (i === 2 || i === 4) s.add(`<circle cx="${x + 100}" cy="${y + 84}" r="60" stroke="${hues[0]}" stroke-opacity=".55" stroke-dasharray="2 6"/><circle cx="${x + 142}" cy="${y + 41}" r="5" fill="${hues[0]}"/>`)
-    s.add(s.text(x + 206, y + 42, title, { size: 23, weight: 'b', fill: C.lavender, spacing: 0.8 }))
+    s.add(s.text(x + 206, y + 42, title, { size: 23, weight: 'b', fill: s.linear('cat', [[0, C.lavender], [1, '#F0ABFC']], 'gradientUnits="userSpaceOnUse" x1="0" y1="-700" x2="0" y2="60"'), spacing: 0.8 }))
     list.forEach((t, k) => {
       const [a, b] = at(k)
       s.add(`<circle cx="${a}" cy="${b - 6}" r="8" fill="${hues[1]}" opacity=".3"/><circle cx="${a}" cy="${b - 6}" r="3.4" fill="${C.white}"/>`, s.text(a + 14, b, t, { size: 18 }))
@@ -190,7 +190,7 @@ function banner(name, h, lines, desc, seed, art, { size = 42, x = 46, note } = {
   art(s)
   const lead = size * 1.12
   const top = (h - (lines.length - 1) * lead - (note ? 30 : 0)) / 2 + size * 0.35
-  lines.forEach((l, i) => s.add(s.text(x, top + i * lead, l, { size, weight: 'x', spacing: 1 })))
+  lines.forEach((l, i) => s.add(s.heading(x, top + i * lead, l, { size, spacing: 1 })))
   if (note) s.add(s.text(x, top + (lines.length - 1) * lead + 36, note, { size: 19, fill: C.lavender }))
   s.frame().save()
 }
@@ -233,7 +233,7 @@ banner('contact-portal', 250, ['LET’S CONNECT', 'ACROSS THE', 'DIGITAL UNIVERS
 function label(name, title, hues, seed) {
   const s = new Svg(name, 1000, 76, title, 'A slim neon strip with a small ringed planet.', seed)
   s.space({ clouds: 9, strength: 0.7, r: 14 })
-  s.add(s.planet(58, 38, 15, { hues }), s.text(104, 48, title, { size: 28, weight: 'x', spacing: 1.2 }))
+  s.add(s.planet(58, 38, 15, { hues }), s.heading(104, 48, title, { size: 28, weight: 'x', spacing: 1.2 }))
   const beam = s.linear('beam', [[0, C.violet], [0.5, C.pink], [1, C.pink, 0]], 'gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="960" y2="0"')
   s.add(`<path d="M${n(130 + measure(title, { size: 28, weight: 'x', spacing: 1.2 }))} 38H960" stroke="${beam}" stroke-width="2"/>`)
   s.frame({ r: 14 }).save()
@@ -258,7 +258,7 @@ function achievements(name, cols) {
   const rows = Math.ceil(CERTS.length / cols)
   const s = new Svg(name, w, 104 + rows * (ch + gap) + 10, 'Certifications', CERTS.map(([, t, i]) => `${t.join(' ')} (${i})`).join('; ') + '.', 85)
   s.space({ clouds: 13, strength: 0.8 })
-  s.add(s.text(w / 2, 62, 'CERTIFICATIONS', { size: 40, weight: 'x', anchor: 'middle', spacing: 1.5 }))
+  s.add(s.heading(w / 2, 62, 'CERTIFICATIONS', { size: 40, weight: 'x', anchor: 'middle', spacing: 1.5 }))
   const holo = s.linear('holo', [[0, C.neon, 0.34], [0.5, C.blue, 0.1], [1, C.violet, 0.3]], 'x1="0" y1="0" x2="1" y2="1"')
   const rim = s.linear('rim', [[0, C.lavender], [0.5, C.neon, 0.35], [1, C.pink]], 'x1="0" y1="0" x2="1" y2="1"')
   const left = (w - cols * cardW - (cols - 1) * gap) / 2
@@ -289,7 +289,7 @@ achievements('achievements-galaxy-mobile', 1)
     'A small glowing ringed planet in a purple nebula, with a thank-you message.', 96)
   s.space({ clouds: 14 })
   s.add(s.planet(500, 72, 27, { flow: true, glow: 0.7 }))
-  s.add(s.text(500, 160, 'DESIGNED WITH PASSION.  BUILT WITH CODE.  INSPIRED BY INNOVATION.', { size: 22, weight: 'b', anchor: 'middle', spacing: 0.8 }))
+  s.add(s.heading(500, 160, 'DESIGNED WITH PASSION.  BUILT WITH CODE.  INSPIRED BY INNOVATION.', { size: 22, weight: 'b', anchor: 'middle', spacing: 0.8 }))
   s.add(s.text(500, 196, 'Thank you for visiting my corner of the universe.', { size: 19, fill: C.lavender, anchor: 'middle' }))
   s.frame().save()
 }
@@ -304,7 +304,7 @@ achievements('achievements-galaxy-mobile', 1)
     'Placeholder. The repository has a Power BI file but no dashboard screenshot.', 17)
   s.space({ clouds: 14, r: 1 })
   s.add(s.planet(600, 235, 88, { hues: HUES.blue }))
-  s.add(s.text(600, 460, 'REAL ESTATE MARKET TRENDS', { size: 54, weight: 'x', anchor: 'middle' }))
+  s.add(s.heading(600, 460, 'REAL ESTATE MARKET TRENDS', { size: 54, weight: 'x', anchor: 'middle' }))
   s.add(s.text(600, 520, 'Dashboard screenshot coming soon', { size: 34, fill: C.lavender, anchor: 'middle' }), '</g>')
   s.save()
 }

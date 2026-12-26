@@ -64,6 +64,12 @@ export class Svg {
     return `<g transform="translate(${n(left)} ${n(y)}) scale(${+k.toFixed(4)})" fill="${fill}"${extra}>${uses}</g>`
   }
 
+  // Section titles: white that warms to a soft pink at the lower edge.
+  heading(x, y, str, o = {}) {
+    const fill = this.linear('soft', [[0, C.white], [0.5, '#F6ECFF'], [1, '#FFA6E9']], 'gradientUnits="userSpaceOnUse" x1="0" y1="-720" x2="0" y2="40"')
+    return this.text(x, y, str, { weight: 'x', ...o, fill })
+  }
+
   linear(id, stops, attrs = 'x1="0" y1="0" x2="1" y2="0"') {
     this.def(id, `<linearGradient id="${id}" ${attrs}>${stopTags(stops)}</linearGradient>`)
     return `url(#${id})`
@@ -101,7 +107,7 @@ export class Svg {
       layer(dots(count), 1.1, C.lavender, 0.5),
       layer(dots(Math.round(count / 3)), 1.7, C.white, 0.75),
       layer(dots(Math.round(count / 9)), 2.4, C.white, 0.9, 'tw a'),
-      layer(dots(Math.round(count / 9)), 2.2, C.lavender, 0.9, 'tw b'),
+      layer(dots(Math.round(count / 9)), 2.3, '#FF9BE8', 0.9, 'tw b'),
     )
     this.css.push('.tw{animation:tw 4.5s ease-in-out infinite}.b{animation-duration:6.5s;animation-delay:-3s}@keyframes tw{50%{opacity:.18}}')
     return this

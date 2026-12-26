@@ -30,7 +30,7 @@ const summary = `${number(total)} contribution${total === 1 ? '' : 's'} in the l
 const s = new Svg('contribution-galaxy', 1000, 196, 'My contribution galaxy', `${summary}, on ${active} active days, from ${days[0].date} to ${days.at(-1).date}.`, 88)
 const title = 'MY CONTRIBUTION GALAXY'
 s.space({ clouds: 12, strength: 0.7 })
-s.add(s.text(48, 37, title, { size: 22, weight: 'x', spacing: 0.8 }))
+s.add(s.heading(48, 37, title, { size: 22, weight: 'x', spacing: 0.8 }))
 s.add(s.text(66 + measure(title, { size: 22, weight: 'x', spacing: 0.8 }), 36, `${summary}, on ${active} active days`, { size: 16, fill: C.lavender }))
 
 const step = 17
