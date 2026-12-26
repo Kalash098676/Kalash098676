@@ -147,7 +147,8 @@ Build scalable applications, improve my technical expertise and contribute to im
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><img src="assets/projects/hr-analysis-overview.png" width="100%" alt="HR Analysis Tableau dashboard: headcount, departments, locations, demographics, performance and income"/></a>
+<p align="center"><a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><img src="assets/projects/hr-analysis-overview.png" width="88%" alt="HR Analysis Tableau dashboard: headcount, departments, locations, demographics, performance and income"/></a><br/>
+<a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><img src="assets/projects/hr-analysis-details.png" width="88%" alt="HR Analysis Tableau dashboard, second page: employee details with filters"/></a></p>
 </td>
 <td width="50%" valign="top">
 <h4>HR Analysis Dashboard</h4>
@@ -206,7 +207,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="middle">
 <p align="center"><a href="https://github.com/Kalash098676/Pizza_sales_analysis"><img src="assets/projects/pizza.webp" width="80%" alt="Pizza Sales Power BI dashboard"/></a></p>
 </td>
 <td width="50%" valign="top">
