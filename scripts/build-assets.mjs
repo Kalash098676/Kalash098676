@@ -10,7 +10,7 @@ const HUES = {
 
 /* ---------- hero ---------- */
 
-const ROLES = ['Full Stack Developer', 'MERN Stack Developer', 'AI Enthusiast', 'Data Analytics Explorer', 'Problem Solver']
+const ROLES = ['Full Stack Developer', 'MERN Stack Developer', 'Data Analyst', 'Data Analytics Explorer', 'Problem Solver']
 
 // Typewriter: one clip rectangle per phrase, opened a letter at a time.
 function typing(s, x, y, size) {
@@ -75,8 +75,8 @@ function moon(s, cx, cy, rx, r, tilt, dur) {
 }
 
 function hero(name, w, h, o) {
-  const s = new Svg(name, w, h, 'Kalash Tyagi: Full Stack Developer, AI Enthusiast, Data Analyst',
-    'A glowing ringed purple planet above a neon city at night, with the name Kalash Tyagi in large letters. Building intelligent applications, exploring emerging technologies and transforming ideas into impactful digital experiences.', o.seed)
+  const s = new Svg(name, w, h, 'Kalash Tyagi: Full Stack Developer, Data Analyst',
+    'A glowing ringed purple planet above a neon city at night, with the name Kalash Tyagi in large letters. Building scalable web applications and transforming data into meaningful business insights.', o.seed)
   s.space({ clouds: 18, stars: 0.0009, band: o.band, strength: 1.05 })
   s.add(`<path class="shoot" d="M${w * 0.62} 34l-90 32" stroke="${s.linear('tail', [[0, C.white, 0], [1, C.white]])}" stroke-width="1.6" stroke-linecap="round"/>`)
   s.css.push('.shoot{opacity:0;animation:shoot 11s ease-in infinite 3s}@keyframes shoot{0%{opacity:0;transform:translate(120px,-43px)}2%{opacity:.9}7%{opacity:0;transform:translate(-190px,68px)}100%{opacity:0;transform:translate(-190px,68px)}}')
@@ -105,17 +105,17 @@ hero('hero-galaxy', 1000, 500, {
   seed: 11, band: 0.42, x: 52, planet: [790, 170, 112], city: 72,
   veil: (s) => s.linear('veil', [[0, C.black, 0.72], [0.45, C.black, 0.45], [0.68, C.black, 0]]),
   name: { y: 136, size: 122 },
-  subtitle: { y: 290, size: 18.5, spacing: 0.6, lines: ['FULL STACK DEVELOPER  |  AI ENTHUSIAST  |  DATA ANALYST'] },
+  subtitle: { y: 291, size: 24, spacing: 0.6, lines: ['FULL STACK DEVELOPER  |  DATA ANALYST'] },
   typing: { y: 337, size: 27 },
-  tagline: { y: 376, size: 17, lines: ['Building intelligent applications, exploring emerging technologies', 'and transforming ideas into impactful digital experiences.'] },
+  tagline: { y: 376, size: 17, lines: ['Building scalable web applications and transforming data', 'into meaningful business insights.'] },
 })
 hero('hero-galaxy-mobile', 600, 760, {
   seed: 12, band: 0.3, x: 36, planet: [420, 150, 92], city: 70,
   veil: (s) => s.linear('veil', [[0.25, C.black, 0], [0.5, C.black, 0.5], [1, C.black, 0.3]], 'x1="0" y1="0" x2="0" y2="1"'),
   name: { y: 352, size: 128 },
-  subtitle: { y: 520, size: 27, spacing: 0.6, lines: ['FULL STACK DEVELOPER', 'AI ENTHUSIAST  |  DATA ANALYST'] },
+  subtitle: { y: 520, size: 27, spacing: 0.6, lines: ['FULL STACK DEVELOPER', 'DATA ANALYST'] },
   typing: { y: 608, size: 32 },
-  tagline: { y: 652, size: 22, lines: ['Building intelligent applications and', 'impactful digital experiences.'] },
+  tagline: { y: 652, size: 22, lines: ['Building scalable web applications and', 'transforming data into business insights.'] },
 })
 
 /* ---------- identity card ---------- */
@@ -194,9 +194,9 @@ function banner(name, h, lines, desc, seed, art, { size = 42, x = 46, note } = {
   s.frame().save()
 }
 
-banner('projects-constellation', 220, ['FEATURED', 'PROJECTS'], 'A constellation whose stars are SharePlate, SkillBarter, UniNest, PulseWatch, SnapFeed and Fitness.', 41, (s) => {
-  const pts = [[430, 150, 'SharePlate'], [530, 62, 'SkillBarter'], [645, 122, 'UniNest'], [738, 52, 'PulseWatch'], [812, 158, 'SnapFeed'], [908, 88, 'Fitness']]
-  s.add(`<path d="M${pts.map((p) => `${p[0]} ${p[1]}`).join('L')}M645 122L812 158" stroke="${C.lavender}" stroke-opacity=".5" stroke-width="1.3"/>`)
+banner('projects-constellation', 220, ['FEATURED', 'PROJECTS'], 'A constellation whose stars are SharePlate, SkillBarter, UniNest and PulseWatch.', 41, (s) => {
+  const pts = [[450, 142, 'SharePlate'], [590, 62, 'SkillBarter'], [745, 134, 'UniNest'], [895, 66, 'PulseWatch']]
+  s.add(`<path d="M${pts.map((p) => `${p[0]} ${p[1]}`).join('L')}" stroke="${C.lavender}" stroke-opacity=".5" stroke-width="1.3"/>`)
   const glow = s.radial('star', [[0, C.lavender, 0.9], [0.25, C.violet, 0.5], [1, C.violet, 0]])
   pts.forEach(([x, y, t], i) => s.add(`<circle class="tw${i % 2 ? ' b' : ''}" cx="${x}" cy="${y}" r="26" fill="${glow}"/><path d="M${x} ${y - 11}l2.6 8.4 8.4 2.6-8.4 2.6-2.6 8.4-2.6-8.4-8.4-2.6 8.4-2.6Z" fill="${C.white}"/>`, s.text(x, y + 33, t, { size: 17, weight: 'b', anchor: 'middle' })))
 })
@@ -227,6 +227,18 @@ banner('contact-portal', 250, ['LET’S CONNECT', 'ACROSS THE', 'DIGITAL UNIVERS
   s.css.push('.spin{animation:spin 30s linear infinite}.back{animation-direction:reverse;animation-duration:44s}@keyframes spin{to{transform:rotate(360deg)}}')
   s.add(s.planet(800, 125, 30, { hues: HUES.orchid, flow: true }))
 }, { size: 44 })
+
+// Slim strips that separate the two kinds of dashboards.
+function label(name, title, hues, seed) {
+  const s = new Svg(name, 1000, 76, title, 'A slim neon strip with a small ringed planet.', seed)
+  s.space({ clouds: 9, strength: 0.7, r: 14 })
+  s.add(s.planet(58, 38, 15, { hues }), s.text(104, 48, title, { size: 28, weight: 'x', spacing: 1.2 }))
+  const beam = s.linear('beam', [[0, C.violet], [1, C.blue, 0]], 'gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="960" y2="0"')
+  s.add(`<path d="M${n(130 + measure(title, { size: 28, weight: 'x', spacing: 1.2 }))} 38H960" stroke="${beam}" stroke-width="2"/>`)
+  s.frame({ r: 14 }).save()
+}
+label('label-tableau', 'TABLEAU', HUES.blue, 57)
+label('label-power-bi', 'POWER BI', HUES.orchid, 58)
 
 /* ---------- certifications ---------- */
 

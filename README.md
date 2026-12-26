@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero-galaxy-mobile.svg"/>
-    <img src="assets/hero-galaxy.svg" width="100%" alt="Kalash Tyagi: Full Stack Developer, AI Enthusiast, Data Analyst. Building intelligent applications, exploring emerging technologies and transforming ideas into impactful digital experiences."/>
+    <img src="assets/hero-galaxy.svg" width="100%" alt="Kalash Tyagi: Full Stack Developer, Data Analyst. Building scalable web applications and transforming data into meaningful business insights."/>
   </picture>
 </p>
 
@@ -39,7 +39,7 @@ Software Engineer Intern, True Knock Tech (Jul – Aug 2026)
 B.Tech in Information Technology, KIET Group of Institutions (2023 – 2027)
 
 **Interests**<br/>
-Full stack development, MERN, artificial intelligence, data analytics, business intelligence and software development
+Full stack development, MERN, data analytics, business intelligence and software development
 
 **Goals**<br/>
 Build scalable applications, improve my technical expertise and contribute to impactful technology solutions.
@@ -62,201 +62,165 @@ Build scalable applications, improve my technical expertise and contribute to im
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://s-p-v2.vercel.app"><img src="assets/projects/shareplate.webp" width="100%" alt="SharePlate screenshot"/></a>
+<a href="https://s-p-v2.vercel.app"><img src="assets/projects/shareplate.webp" width="100%" alt="SharePlate landing page"/></a>
 <h4>SharePlate</h4>
-<p>Food donation and redistribution. Offers surplus food to the best-placed NGO and sends a verified volunteer, in English and Hindi.</p>
+<p>Food donation and redistribution platform. Offers surplus food to the best-placed NGO and sends a verified volunteer, in English and Hindi.</p>
 <ul>
-<li>AI fills in the donation form from a photo</li>
+<li>Donation form filled in from a photo</li>
 <li>Handover by one-time code or QR</li>
 <li>Live rescue map and hunger heatmap</li>
 </ul>
-<p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Socket.IO</code> <code>Gemini</code></p>
+<p>
+<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Socket.IO-4C1D95?style=flat-square&logo=socketdotio&logoColor=C4B5FD" alt="Socket.IO"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-4C1D95?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS"/>
+</p>
 <p><a href="https://github.com/Kalash098676/S_P_v2"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://s-p-v2.vercel.app"><b>Live demo</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://skill-barter-amber.vercel.app"><img src="assets/projects/skillbarter.webp" width="100%" alt="SkillBarter screenshot"/></a>
+<a href="https://skill-barter-amber.vercel.app"><img src="assets/projects/skillbarter.webp" width="100%" alt="SkillBarter landing page"/></a>
 <h4>SkillBarter</h4>
-<p>Skill exchange without money, through two-way swaps and three-person circles. The live app is called SkillCircle.</p>
+<p>Skill exchange and collaboration platform with two-way swaps and three-person circles. The live app is called SkillCircle.</p>
 <ul>
 <li>Match scores for swaps and circles</li>
 <li>Classes booked automatically with a video link</li>
 <li>Chat, reviews and an admin panel</li>
 </ul>
-<p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Tailwind CSS</code></p>
+<p>
+<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-4C1D95?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS"/>
+</p>
 <p><a href="https://github.com/Kalash098676/SkillBarter"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://skill-barter-amber.vercel.app"><b>Live demo</b></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hostel-orpin-six.vercel.app"><img src="assets/projects/uninest.webp" width="100%" alt="UniNest screenshot"/></a>
+<a href="https://hostel-orpin-six.vercel.app"><img src="assets/projects/uninest.webp" width="100%" alt="UniNest landing page"/></a>
 <h4>UniNest</h4>
-<p>Hostel management for students, wardens and staff on one role-based platform.</p>
+<p>Hostel management system for students, wardens and staff on one role-based platform.</p>
 <ul>
 <li>Lifestyle-based roommate matching</li>
-<li>Complaint tracking and QR visitor passes</li>
+<li>Complaint tracking and digital visitor passes</li>
 <li>Mess menus with ratings, CSV reports</li>
 </ul>
-<p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Tailwind CSS</code></p>
+<p>
+<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-4C1D95?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS"/>
+</p>
 <p><a href="https://github.com/Kalash098676/hostel"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://hostel-orpin-six.vercel.app"><b>Live demo</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://pulse-watch-black.vercel.app"><img src="assets/projects/pulsewatch.webp" width="100%" alt="PulseWatch screenshot"/></a>
+<a href="https://pulse-watch-black.vercel.app"><img src="assets/projects/pulsewatch.webp" width="100%" alt="PulseWatch outage simulator"/></a>
 <h4>PulseWatch</h4>
-<p>Website uptime monitor with public status pages and machine-learning anomaly detection.</p>
+<p>Website uptime monitor with public status pages and automatic detection of unusual response times.</p>
 <ul>
 <li>Incidents with root cause hints</li>
-<li>Isolation Forest finds unusual response times</li>
+<li>Dashboards with uptime, graphs and history</li>
 <li>Simulator you can try without an account</li>
 </ul>
-<p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Python</code> <code>scikit-learn</code></p>
+<p>
+<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Python-4C1D95?style=flat-square&logo=python&logoColor=C4B5FD" alt="Python"/>
+<img src="https://img.shields.io/badge/scikit--learn-4C1D95?style=flat-square&logo=scikitlearn&logoColor=C4B5FD" alt="scikit-learn"/>
+</p>
 <p><a href="https://github.com/Kalash098676/PulseWatch"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://pulse-watch-black.vercel.app"><b>Live demo</b></a></p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://snap-feed-yer8.vercel.app/"><img src="assets/projects/snapfeed.webp" width="100%" alt="SnapFeed screenshot"/></a>
-<h4>SnapFeed</h4>
-<p>Full-stack photo sharing app with a React client and an Express API.</p>
-<ul>
-<li>Photo upload with captions</li>
-<li>Shared, auto-refreshing feed</li>
-</ul>
-<p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>ImageKit</code></p>
-<p><a href="https://github.com/Kalash098676/snapFeed"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://snap-feed-yer8.vercel.app/"><b>Live demo</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://fitness-vkhj.vercel.app"><img src="assets/projects/fitnut.webp" width="100%" alt="AI Powered Fitness Website screenshot"/></a>
-<h4>AI Powered Fitness Website</h4>
-<p>Workouts, nutrition and health guides in one responsive site. Built in a team of four.</p>
-<ul>
-<li>20+ workout plans and health guides</li>
-<li>Meal and progress tracking pages</li>
-<li>Chatbot for common questions</li>
-</ul>
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-<p><a href="https://github.com/Kalash098676/Fitness"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://fitness-vkhj.vercel.app"><b>Live demo</b></a></p>
-</td>
-</tr>
 </table>
-
-<p align="center">
-  <b>More in orbit:</b>
-  <a href="https://github.com/Kalash098676/mohalla-mart">Mohalla Mart</a> (neighbourhood marketplace) &nbsp;·&nbsp;
-  <a href="https://github.com/Kalash098676/spotify_backend">Spotify Backend</a> (music streaming API) &nbsp;·&nbsp;
-  <a href="https://github.com/Kalash098676/UI-verse">Gentle UI</a> (CSS component library)
-</p>
 
 <h3 id="analytics" align="center"><img src="assets/analytics-control-room.svg" width="100%" alt="Data analytics and business intelligence"/></h3>
 
-<h4 align="center">Tableau projects</h4>
+<h4 align="center"><img src="assets/label-tableau.svg" width="100%" alt="Tableau"/></h4>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/RoadAccidentAnalysisDashboard_17834191284030/Dashboard1"><img src="assets/projects/road-accident.webp" width="100%" alt="Road Accident Analysis Tableau dashboard"/></a>
-<h4>Road Accident Analysis</h4>
-<p><b>Problem:</b> where, when and in which conditions do road accidents cause the most harm?</p>
+<td valign="top">
+<a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/RoadAccidentAnalysisDashboard_17834191284030/Dashboard1"><img src="assets/projects/road-accident-dashboard.jpg" width="100%" alt="Road Accident Analysis Tableau dashboard: accidents, casualties, vehicle types, weather, road surface, road types and a map"/></a>
+<h4>Road Accident Trends and Casualty Analysis</h4>
+<p><b>Business problem:</b> find out where, when and in which conditions road accidents cause the most harm, to support road safety planning.</p>
 <ul>
-<li>182,115 accidents and 247,780 casualties analysed</li>
-<li>Single carriageways have the most casualties</li>
-<li>Most casualties happen on dry roads</li>
+<li>182,115 accidents and 247,780 casualties, of which 5,351 were fatal</li>
+<li>Single carriageways have the most casualties, well ahead of dual carriageways</li>
+<li>67.55% of casualties happen on dry roads</li>
+<li>Cars are involved in the largest share of casualties</li>
 </ul>
-<p><code>Tableau</code> <code>Data Visualization</code></p>
+<p>
+<img src="https://img.shields.io/badge/Tableau-4C1D95?style=flat-square" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Data%20Visualization-4C1D95?style=flat-square" alt="Data Visualization"/>
+</p>
 <p><a href="https://github.com/Kalash098676/Road-Accident-Trends-Casualty-Analysis"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/RoadAccidentAnalysisDashboard_17834191284030/Dashboard1"><b>View on Tableau Public</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><img src="assets/projects/hr-analytics.webp" width="100%" alt="HR Analysis Tableau dashboard"/></a>
-<h4>HR Analysis Dashboard</h4>
-<p><b>Problem:</b> give HR one place to follow headcount, hiring, terminations and pay.</p>
-<ul>
-<li>7,950 active employees across two dashboard pages</li>
-<li>Operations is the largest department</li>
-<li>Synthetic dataset, made for learning</li>
-</ul>
-<p><code>Tableau</code> <code>Excel</code> <code>Figma</code></p>
-<p><a href="https://github.com/Kalash098676/HR-analysis-Dashboard"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><b>View on Tableau Public</b></a></p>
 </td>
 </tr>
 </table>
 
-<h4 align="center">Power BI projects</h4>
+<h4 align="center"><img src="assets/label-power-bi.svg" width="100%" alt="Power BI"/></h4>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kalash098676/Blinkit-Sales-Analysis"><img src="assets/projects/blinkit.webp" width="100%" alt="Blinkit Sales Power BI dashboard"/></a>
 <h4>Blinkit Sales Analysis</h4>
-<p><b>Problem:</b> which outlets, locations and products drive sales?</p>
+<p><b>Business problem:</b> which outlets, locations and products drive sales?</p>
 <ul>
 <li>$997K total sales over 7,060 items</li>
 <li>Tier 2 locations sell the most</li>
 <li>Fruits and vegetables are the top category</li>
 </ul>
-<p><code>Power BI</code> <code>Power Query</code> <code>DAX</code></p>
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-4C1D95?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
+<img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
+</p>
 <p><a href="https://github.com/Kalash098676/Blinkit-Sales-Analysis"><b>Repository</b></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kalash098676/Bank_loan_analysis"><img src="assets/projects/bank-loan.webp" width="100%" alt="Bank Loan Power BI dashboard"/></a>
 <h4>Bank Loan Analysis</h4>
-<p><b>Problem:</b> monitor applications, repayments and borrower risk.</p>
+<p><b>Business problem:</b> monitor loan applications, repayments and borrower risk.</p>
 <ul>
 <li>38.6K applications, $435.8M funded</li>
 <li>86.2% good loans, 13.8% bad loans</li>
 <li>Synthetic dataset, made for learning</li>
 </ul>
-<p><code>Power BI</code> <code>Power Query</code> <code>DAX</code></p>
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-4C1D95?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
+<img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
+</p>
 <p><a href="https://github.com/Kalash098676/Bank_loan_analysis"><b>Repository</b></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kalash098676/Pizza_sales_analysis"><img src="assets/projects/pizza.webp" width="100%" alt="Pizza Sales Power BI dashboard"/></a>
+</td>
+<td width="50%" valign="top">
 <h4>Pizza Sales Analysis</h4>
-<p><b>Problem:</b> when do customers order, and which pizzas earn their place on the menu?</p>
+<p><b>Business problem:</b> when do customers order, and which pizzas earn their place on the menu?</p>
 <ul>
 <li>21,350 orders and 49,574 pizzas sold</li>
 <li>Friday is the busiest day</li>
 <li>Large pizzas bring in 45.89% of revenue</li>
 </ul>
-<p><code>Power BI</code> <code>SQL</code> <code>DAX</code></p>
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-4C1D95?style=flat-square" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20Query-4C1D95?style=flat-square" alt="Power Query"/>
+<img src="https://img.shields.io/badge/DAX-4C1D95?style=flat-square" alt="DAX"/>
+<img src="https://img.shields.io/badge/SQL-4C1D95?style=flat-square" alt="SQL"/>
+</p>
 <p><a href="https://github.com/Kalash098676/Pizza_sales_analysis"><b>Repository</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Kalash098676/E-comerce-interactive-dashboard-dataset2-"><img src="assets/projects/ecommerce-interactive.webp" width="100%" alt="E-commerce interactive Power BI dashboard"/></a>
-<h4>E-commerce Interactive Dashboard</h4>
-<p><b>Problem:</b> drill into online sales and profit by state, category and quarter.</p>
-<ul>
-<li>438K sales and 37K profit</li>
-<li>Clothing is 62.62% of quantity sold</li>
-<li>Cash on delivery is the top payment mode</li>
-</ul>
-<p><code>Power BI</code> <code>SQL</code> <code>Excel</code></p>
-<p><a href="https://github.com/Kalash098676/E-comerce-interactive-dashboard-dataset2-"><b>Repository</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Kalash098676/E-comerce-basic-PowerBI-dashboard"><img src="assets/projects/ecommerce-overview.webp" width="100%" alt="E-commerce Power BI dashboard"/></a>
-<h4>E-commerce Dashboard</h4>
-<p><b>Problem:</b> one view of revenue, cost and profit across products and regions.</p>
-<ul>
-<li>12.17M sales and 7.46M profit</li>
-<li>Six categories, five regions, six payment methods</li>
-</ul>
-<p><code>Power BI</code> <code>Power Query</code> <code>DAX</code> <code>Excel</code></p>
-<p><a href="https://github.com/Kalash098676/E-comerce-basic-PowerBI-dashboard"><b>Repository</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Kalash098676/real_estate_market_trends"><img src="assets/projects/real-estate-placeholder.svg" width="100%" alt="Real Estate Market Trends, screenshot coming soon"/></a>
-<h4>Real Estate Market Trends</h4>
-<p><b>Problem:</b> show when, where and why property prices differ.</p>
-<ul>
-<li>Price trends by month and year</li>
-<li>Effect of size, bedrooms and location</li>
-<li>Outlier analysis</li>
-</ul>
-<p><code>Power BI</code> <code>Power Query</code> <code>DAX</code></p>
-<p><a href="https://github.com/Kalash098676/real_estate_market_trends"><b>Repository</b></a></p>
 </td>
 </tr>
 </table>
