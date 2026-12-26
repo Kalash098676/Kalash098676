@@ -231,20 +231,12 @@ Build scalable applications, improve my technical expertise and contribute to im
 <h3 id="activity" align="center"><img src="assets/command-center.svg" width="100%" alt="GitHub command center"/></h3>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kalash098676&theme=midnight_purple" width="100%" alt="GitHub profile summary for Kalash098676"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kalash098676&theme=midnight_purple" width="49%" alt="GitHub stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kalash098676&theme=midnight_purple" width="49%" alt="Languages used across repositories"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kalash098676&background=05030A&border=8B5CF6&stroke=6366F1&ring=A855F7&fire=A855F7&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=C4B5FD" width="70%" alt="GitHub contribution streak"/>
-</p>
-<p align="center">
-  <img src="assets/contribution-galaxy.svg" width="100%" alt="My contribution galaxy: a purple calendar of my GitHub contributions over the last year"/>
-</p>
-<p align="center">
-  <b>Recently active</b><br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kalash098676&theme=midnight_purple" width="520" alt="GitHub profile summary for Kalash098676"/><br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kalash098676&theme=midnight_purple" width="258" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kalash098676&theme=midnight_purple" width="258" alt="Languages used across repositories"/><br/>
+  <img src="https://streak-stats.demolab.com?card_width=750&card_height=170&user=Kalash098676&background=05030A&border=8B5CF6&stroke=6366F1&ring=A855F7&fire=A855F7&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=C4B5FD" width="560" alt="GitHub contribution streak"/><br/>
+  <img src="assets/contribution-galaxy.svg" width="100%" alt="My contribution galaxy: a purple calendar of my GitHub contributions over the last year"/><br/>
+  <b>Recently active</b> &nbsp;
   <a href="https://github.com/Kalash098676/PulseWatch"><img src="https://img.shields.io/github/last-commit/Kalash098676/PulseWatch?style=flat-square&label=PulseWatch&labelColor=10071D&color=6D28D9" alt="PulseWatch last commit"/></a>
   <a href="https://github.com/Kalash098676/SkillBarter"><img src="https://img.shields.io/github/last-commit/Kalash098676/SkillBarter?style=flat-square&label=SkillBarter&labelColor=10071D&color=6D28D9" alt="SkillBarter last commit"/></a>
   <a href="https://github.com/Kalash098676/S_P_v2"><img src="https://img.shields.io/github/last-commit/Kalash098676/S_P_v2?style=flat-square&label=SharePlate&labelColor=10071D&color=6D28D9" alt="SharePlate last commit"/></a>

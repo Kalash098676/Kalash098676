@@ -1,6 +1,6 @@
 // Draws assets/contribution-galaxy.svg from the public GitHub contribution calendar.
 // Run by .github/workflows/contributions.yml every day. No token and no dependencies.
-import { C, Svg } from './svg.mjs'
+import { C, Svg, measure } from './svg.mjs'
 
 const user = process.env.GITHUB_REPOSITORY_OWNER || 'Kalash098676'
 const res = await fetch(`https://github.com/users/${user}/contributions`, { headers: { 'accept-language': 'en-US' } })
@@ -27,11 +27,11 @@ const active = days.filter((d) => d.count > 0).length
 const number = (v) => v.toLocaleString('en-US')
 const summary = `${number(total)} contribution${total === 1 ? '' : 's'} in the last year`
 
-const s = new Svg('contribution-galaxy', 1000, 292, 'My contribution galaxy', `${summary}, on ${active} active days, from ${days[0].date} to ${days.at(-1).date}.`, 88)
+const s = new Svg('contribution-galaxy', 1000, 196, 'My contribution galaxy', `${summary}, on ${active} active days, from ${days[0].date} to ${days.at(-1).date}.`, 88)
+const title = 'MY CONTRIBUTION GALAXY'
 s.space({ clouds: 12, strength: 0.7 })
-s.add(s.text(48, 58, 'MY CONTRIBUTION GALAXY', { size: 34, weight: 'x', spacing: 1 }))
-s.add(s.text(48, 88, `${summary}, on ${active} active days`, { size: 18, fill: C.lavender }))
-s.add(s.planet(925, 56, 20, {}))
+s.add(s.text(48, 37, title, { size: 22, weight: 'x', spacing: 0.8 }))
+s.add(s.text(66 + measure(title, { size: 22, weight: 'x', spacing: 0.8 }), 36, `${summary}, on ${active} active days`, { size: 16, fill: C.lavender }))
 
 const step = 17
 const fills = ['#1C1236', '#4C1D95', '#7C3AED', '#B06CFF', '#EBDDFF']
@@ -44,7 +44,7 @@ days.forEach((d, i) => {
   const col = Math.floor((i + offset) / 7)
   const row = (i + offset) % 7
   const x = 48 + col * step
-  const y = 130 + row * step
+  const y = 66 + row * step
   cells[d.level] += `M${x + 3} ${y}h8a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3Z`
   const date = new Date(`${d.date}T00:00:00Z`)
   if (row === 0 && date.getUTCMonth() !== month) {
@@ -54,12 +54,12 @@ days.forEach((d, i) => {
 })
 // A month that starts right before the next one would overlap it, so it gets no label.
 labels.forEach(([x, name], i) => {
-  if (x < 930 && !(labels[i + 1]?.[0] - x < 40)) s.add(s.text(x, 121, name, { size: 14, fill: C.lavender }))
+  if (x < 930 && !(labels[i + 1]?.[0] - x < 40)) s.add(s.text(x, 59, name, { size: 14, fill: C.lavender }))
 })
 cells.forEach((d, level) => d && s.add(`<path d="${d}" fill="${fills[level]}"${level === 4 ? ' class="glow"' : ''}/>`))
 s.css.push('.glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{fill:#C084FC}}')
-s.add(s.text(806, 274, 'Less', { size: 14, anchor: 'end', fill: C.lavender }))
-fills.forEach((f, i) => s.add(`<rect x="${814 + i * step}" y="262" width="14" height="14" rx="3" fill="${f}"/>`))
-s.add(s.text(904, 274, 'More', { size: 14, fill: C.lavender }))
+s.add(s.text(814, 36, 'Less', { size: 14, anchor: 'end', fill: C.lavender }))
+fills.forEach((f, i) => s.add(`<rect x="${821 + i * step}" y="24" width="14" height="14" rx="3" fill="${f}"/>`))
+s.add(s.text(910, 36, 'More', { size: 14, fill: C.lavender }))
 s.frame().save()
 console.log(summary)
