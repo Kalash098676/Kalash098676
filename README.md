@@ -71,12 +71,12 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Live rescue map and hunger heatmap</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Socket.IO-4C1D95?style=flat-square&logo=socketdotio&logoColor=C4B5FD" alt="Socket.IO"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-4C1D95?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Socket.IO-BE1889?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-BE1889?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
 </p>
 <p><a href="https://github.com/Kalash098676/S_P_v2"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://s-p-v2.vercel.app"><b>Live demo</b></a></p>
 </td>
@@ -90,11 +90,11 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Chat, reviews and an admin panel</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-4C1D95?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-BE1889?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
 </p>
 <p><a href="https://github.com/Kalash098676/SkillBarter"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://skill-barter-amber.vercel.app"><b>Live demo</b></a></p>
 </td>
@@ -110,11 +110,11 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Mess menus with ratings, CSV reports</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-4C1D95?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-BE1889?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
 </p>
 <p><a href="https://github.com/Kalash098676/hostel"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://hostel-orpin-six.vercel.app"><b>Live demo</b></a></p>
 </td>
@@ -128,11 +128,11 @@ Build scalable applications, improve my technical expertise and contribute to im
 <li>Simulator you can try without an account</li>
 </ul>
 <p>
-<img src="https://img.shields.io/badge/React-4C1D95?style=flat-square&logo=react&logoColor=C4B5FD" alt="React"/>
+<img src="https://img.shields.io/badge/React-BE1889?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-4C1D95?style=flat-square&logo=nodedotjs&logoColor=C4B5FD" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-4C1D95?style=flat-square&logo=express&logoColor=C4B5FD" alt="Express"/>
+<img src="https://img.shields.io/badge/Express-BE1889?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=C4B5FD" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Python-4C1D95?style=flat-square&logo=python&logoColor=C4B5FD" alt="Python"/>
+<img src="https://img.shields.io/badge/Python-BE1889?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/>
 <img src="https://img.shields.io/badge/scikit--learn-4C1D95?style=flat-square&logo=scikitlearn&logoColor=C4B5FD" alt="scikit-learn"/>
 </p>
 <p><a href="https://github.com/Kalash098676/PulseWatch"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://pulse-watch-black.vercel.app"><b>Live demo</b></a></p>

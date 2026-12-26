@@ -197,8 +197,8 @@ function banner(name, h, lines, desc, seed, art, { size = 42, x = 46, note } = {
 
 banner('projects-constellation', 220, ['FEATURED', 'PROJECTS'], 'A constellation whose stars are SharePlate, SkillBarter, UniNest and PulseWatch.', 41, (s) => {
   const pts = [[450, 142, 'SharePlate'], [590, 62, 'SkillBarter'], [745, 134, 'UniNest'], [895, 66, 'PulseWatch']]
-  s.add(`<path d="M${pts.map((p) => `${p[0]} ${p[1]}`).join('L')}" stroke="${C.lavender}" stroke-opacity=".5" stroke-width="1.3"/>`)
-  const glow = s.radial('star', [[0, C.lavender, 0.9], [0.25, C.violet, 0.5], [1, C.violet, 0]])
+  s.add(`<path d="M${pts.map((p) => `${p[0]} ${p[1]}`).join('L')}" stroke="${C.pink}" stroke-opacity=".75" stroke-width="1.5"/>`)
+  const glow = s.radial('star', [[0, '#FFD6F5', 0.95], [0.25, C.pink, 0.6], [1, C.pink, 0]])
   pts.forEach(([x, y, t], i) => s.add(`<circle class="tw${i % 2 ? ' b' : ''}" cx="${x}" cy="${y}" r="26" fill="${glow}"/><path d="M${x} ${y - 11}l2.6 8.4 8.4 2.6-8.4 2.6-2.6 8.4-2.6-8.4-8.4-2.6 8.4-2.6Z" fill="${C.white}"/>`, s.text(x, y + 33, t, { size: 17, weight: 'b', anchor: 'middle' })))
 })
 
