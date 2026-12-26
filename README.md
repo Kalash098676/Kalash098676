@@ -147,20 +147,21 @@ Build scalable applications, improve my technical expertise and contribute to im
 <table>
 <tr>
 <td valign="top">
-<a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/RoadAccidentAnalysisDashboard_17834191284030/Dashboard1"><img src="assets/projects/road-accident-dashboard.jpg" width="100%" alt="Road Accident Analysis Tableau dashboard: accidents, casualties, vehicle types, weather, road surface, road types and a map"/></a>
-<h4>Road Accident Trends and Casualty Analysis</h4>
-<p><b>Business problem:</b> find out where, when and in which conditions road accidents cause the most harm, to support road safety planning.</p>
+<a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><img src="assets/projects/hr-analysis-overview.png" width="100%" alt="HR Analysis Tableau dashboard: headcount, departments, locations, demographics, performance and income"/></a>
+<h4>HR Analysis Dashboard</h4>
+<p><b>Business problem:</b> give HR teams one place to follow headcount, hiring, terminations, pay and performance.</p>
 <ul>
-<li>182,115 accidents and 247,780 casualties, of which 5,351 were fatal</li>
-<li>Single carriageways have the most casualties, well ahead of dual carriageways</li>
-<li>67.55% of casualties happen on dry roads</li>
-<li>Cars are involved in the largest share of casualties</li>
+<li>7,950 active employees, from 8,950 hired and 1,000 terminated</li>
+<li>Operations is the largest department, with 2,417 active employees</li>
+<li>70% of employees work at headquarters</li>
+<li>Second page with filterable employee details; synthetic dataset, made for learning</li>
 </ul>
 <p>
 <img src="https://img.shields.io/badge/Tableau-4C1D95?style=flat-square" alt="Tableau"/>
-<img src="https://img.shields.io/badge/Data%20Visualization-4C1D95?style=flat-square" alt="Data Visualization"/>
+<img src="https://img.shields.io/badge/Excel-4C1D95?style=flat-square" alt="Excel"/>
+<img src="https://img.shields.io/badge/Figma-4C1D95?style=flat-square" alt="Figma"/>
 </p>
-<p><a href="https://github.com/Kalash098676/Road-Accident-Trends-Casualty-Analysis"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/RoadAccidentAnalysisDashboard_17834191284030/Dashboard1"><b>View on Tableau Public</b></a></p>
+<p><a href="https://github.com/Kalash098676/HR-analysis-Dashboard"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><b>View on Tableau Public</b></a></p>
 </td>
 </tr>
 </table>
