@@ -62,7 +62,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://s-p-v2.vercel.app"><img src="assets/projects/shareplate.webp" width="100%" alt="SharePlate landing page"/></a>
+<p align="center"><a href="https://s-p-v2.vercel.app"><img src="assets/projects/shareplate.webp" width="80%" alt="SharePlate landing page"/></a></p>
 <h4>SharePlate</h4>
 <p>Food donation and redistribution platform. Offers surplus food to the best-placed NGO and sends a verified volunteer, in English and Hindi.</p>
 <ul>
@@ -81,7 +81,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <p><a href="https://github.com/Kalash098676/S_P_v2"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://s-p-v2.vercel.app"><b>Live demo</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://skill-barter-amber.vercel.app"><img src="assets/projects/skillbarter.webp" width="100%" alt="SkillBarter landing page"/></a>
+<p align="center"><a href="https://skill-barter-amber.vercel.app"><img src="assets/projects/skillbarter.webp" width="80%" alt="SkillBarter landing page"/></a></p>
 <h4>SkillBarter</h4>
 <p>Skill exchange and collaboration platform with two-way swaps and three-person circles. The live app is called SkillCircle.</p>
 <ul>
@@ -101,7 +101,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hostel-orpin-six.vercel.app"><img src="assets/projects/uninest.webp" width="100%" alt="UniNest landing page"/></a>
+<p align="center"><a href="https://hostel-orpin-six.vercel.app"><img src="assets/projects/uninest.webp" width="80%" alt="UniNest landing page"/></a></p>
 <h4>UniNest</h4>
 <p>Hostel management system for students, wardens and staff on one role-based platform.</p>
 <ul>
@@ -119,7 +119,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <p><a href="https://github.com/Kalash098676/hostel"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://hostel-orpin-six.vercel.app"><b>Live demo</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://pulse-watch-black.vercel.app"><img src="assets/projects/pulsewatch.webp" width="100%" alt="PulseWatch outage simulator"/></a>
+<p align="center"><a href="https://pulse-watch-black.vercel.app"><img src="assets/projects/pulsewatch.webp" width="80%" alt="PulseWatch outage simulator"/></a></p>
 <h4>PulseWatch</h4>
 <p>Website uptime monitor with public status pages and automatic detection of unusual response times.</p>
 <ul>
@@ -146,8 +146,10 @@ Build scalable applications, improve my technical expertise and contribute to im
 
 <table>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://public.tableau.com/app/profile/kalash.tyagi/viz/HR_details/HRsummary_1"><img src="assets/projects/hr-analysis-overview.png" width="100%" alt="HR Analysis Tableau dashboard: headcount, departments, locations, demographics, performance and income"/></a>
+</td>
+<td width="50%" valign="top">
 <h4>HR Analysis Dashboard</h4>
 <p><b>Business problem:</b> give HR teams one place to follow headcount, hiring, terminations, pay and performance.</p>
 <ul>
@@ -171,7 +173,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kalash098676/Blinkit-Sales-Analysis"><img src="assets/projects/blinkit.webp" width="100%" alt="Blinkit Sales Power BI dashboard"/></a>
+<p align="center"><a href="https://github.com/Kalash098676/Blinkit-Sales-Analysis"><img src="assets/projects/blinkit.webp" width="80%" alt="Blinkit Sales Power BI dashboard"/></a></p>
 <h4>Blinkit Sales Analysis</h4>
 <p><b>Business problem:</b> which outlets, locations and products drive sales?</p>
 <ul>
@@ -187,7 +189,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 <p><a href="https://github.com/Kalash098676/Blinkit-Sales-Analysis"><b>Repository</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Kalash098676/Bank_loan_analysis"><img src="assets/projects/bank-loan.webp" width="100%" alt="Bank Loan Power BI dashboard"/></a>
+<p align="center"><a href="https://github.com/Kalash098676/Bank_loan_analysis"><img src="assets/projects/bank-loan.webp" width="80%" alt="Bank Loan Power BI dashboard"/></a></p>
 <h4>Bank Loan Analysis</h4>
 <p><b>Business problem:</b> monitor loan applications, repayments and borrower risk.</p>
 <ul>
@@ -205,7 +207,7 @@ Build scalable applications, improve my technical expertise and contribute to im
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kalash098676/Pizza_sales_analysis"><img src="assets/projects/pizza.webp" width="100%" alt="Pizza Sales Power BI dashboard"/></a>
+<p align="center"><a href="https://github.com/Kalash098676/Pizza_sales_analysis"><img src="assets/projects/pizza.webp" width="80%" alt="Pizza Sales Power BI dashboard"/></a></p>
 </td>
 <td width="50%" valign="top">
 <h4>Pizza Sales Analysis</h4>
