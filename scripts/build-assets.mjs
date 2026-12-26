@@ -215,11 +215,11 @@ banner('analytics-control-room', 240, ['DATA ANALYTICS &', 'BUSINESS INTELLIGENC
   screen('M976 60l-72 12v76l72 10z', `<path d="M916 126l14-18 14 9 20-28" stroke="${C.lavender}" stroke-width="2.6" opacity=".9"/><circle cx="964" cy="89" r="3.5" fill="${C.white}"/>`)
 }, { size: 36 })
 
-banner('command-center', 92, ['GITHUB COMMAND CENTER'], 'A starship console with a small ringed planet on the radar.', 63, (s) => {
-  s.add(`<g transform="translate(860 46)"><g stroke="${C.violet}" stroke-opacity=".5"><circle r="18"/><circle r="29"/><circle r="40" stroke-dasharray="4 6"/><path d="M-84 0H84M0-44V44" stroke-opacity=".3"/></g><path class="sweep" d="M0 0L40 0A40 40 0 0 0 28.3-28.3Z" fill="${C.violet}" opacity=".35"/></g>`)
+banner('command-center', 110, ['GITHUB COMMAND CENTER'], 'A starship console with a small ringed planet on the radar.', 63, (s) => {
+  s.add(`<g transform="translate(860 55)"><g stroke="${C.violet}" stroke-opacity=".5"><circle r="18"/><circle r="29"/><circle r="40" stroke-dasharray="4 6"/><path d="M-84 0H84M0-44V44" stroke-opacity=".3"/></g><path class="sweep" d="M0 0L40 0A40 40 0 0 0 28.3-28.3Z" fill="${C.violet}" opacity=".35"/></g>`)
   s.css.push('.sweep{animation:sweep 8s linear infinite}@keyframes sweep{to{transform:rotate(360deg)}}')
-  s.add(s.planet(860, 46, 10, { hues: HUES.orchid }))
-}, { size: 34 })
+  s.add(s.planet(860, 55, 11, { hues: HUES.orchid }))
+}, { size: 38 })
 
 banner('contact-portal', 250, ['LET’S CONNECT', 'ACROSS THE', 'DIGITAL UNIVERSE'], 'A glowing portal made of turning rings, with a planet visible on the other side.', 74, (s) => {
   const core = s.radial('core', [[0, '#1E1147'], [0.7, '#2E1065'], [1, C.violet]])
